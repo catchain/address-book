@@ -3,8 +3,10 @@ on:
   push:
     paths:
       - source/*
+      - avatars/*
     branches:
       - master
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
