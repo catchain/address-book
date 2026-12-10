@@ -1377,3 +1377,7 @@
 
 - address: EQAj33y_sRp4Ypuz8zdSGfrhYdTgW1uLhjVHuUNBNxnOA1RW
   name: Orbit Bridge WEMIX Governance
+
+- address: UQAbKzoVl1dvGhzKz5YCDTc7E2uVnSea3DcGIgAsAe1TlNSj
+  name: Bitstamp
+  type: wallet
