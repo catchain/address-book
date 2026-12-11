@@ -371,6 +371,10 @@
 - address: Ef_ee-i8u9m8nPNWuV_3Hp4CVXANb_xzUVXLPUy5G71ODdAg
   name: Telegram Validator 52
 
+- address: EQCPzr5yEMsRQXs4NJv9rOKPcTuhFHnnRIPWEbyH_2uV8r3f
+  name: Telegram Staking Pool 1
+  type: pool
+
 # Tonstakers
 - address: EQCkWxfyhAkim3g2DjKQQg8T5P4g-Q1-K_jErGcDJZ4i-vqR
   name: Tonstakers
