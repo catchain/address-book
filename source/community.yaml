@@ -881,3 +881,11 @@
 - address: EQDgR7jZy9D88IBC3dK4qEJjb9D8WmfCbL9v-4Fjsjzm7cpq
   name: NFTStore Usernames
   type: wallet
+
+- address: UQCKYlDZjM1bZb94CwHk_01bdgQigr3U7yXvASsxX2QOLMNX
+  name: LumenX · NFT & Stars Shop
+  description: |-
+    Telegram NFT & Stars Shop.
+    Website: https://lumenx.store
+    Telegram: https://t.me/LumenXApp
+  type: wallet
