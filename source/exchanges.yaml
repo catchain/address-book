@@ -2586,3 +2586,230 @@
 - address: UQBGR6jV86zPtXzEKceesBFfVMhEfdwluRqYO7kTsW1RR8-d
   name: XT.com Withdrawal
   type: wallet
+
+# DEX contracts from tonkeeper/ton-assets
+- address: EQBZh9CpLZyNlwI7am0PHpVy8T8zdJxAhlG3m3xMi0BoVaUh
+  name: Symbiosis Bridge
+
+- address: EQAWcJ0nO3WtNlSmUjKcqv4735YCviRqu7LMNJoPXsdHVLC9
+  name: Megaton Finance
+
+- address: EQBvfQBOQRuiDEqHODxeNeRs5R2ZYd7HLo990TaJjtVHP6W3
+  name: DeDust HYDRA Vault
+
+- address: EQCxnRVOXU4Spz3svZm_yST1bBZ5OeQ9TbNYnQY26qqvZmnD
+  name: DeDust MY Vault
+
+- address: EQDsH_BC4j4xnvno1YaCcP0wbSX-xTF1m6JXFt8gADxc4m8i
+  name: DeDust TCAPY Vault
+
+- address: EQDZey1RYRkRm5qxOKA6i_N6-BjxzV1xwXwkxrVLkxLk76T2
+  name: DeDust VIRUS Vault
+
+- address: EQCniaSlVY7a842Cf0IsFij5312bkB1XOw62oeN3VLhNVWbZ
+  name: DeDust GOMINING Vault
+
+- address: EQBeWd2_71HcPmAoTX2i9h0HWehA3_G76lxk90yyXmKXuje7
+  name: DeDust JetToN Vault
+
+- address: EQB0YOPyj7Pnfv-66Uj8yONp_Pz7nkEXhIWbNrUkAJyoJM4f
+  name: DeDust Tonio Vault
+
+- address: EQC8jbJfR7Mu7K5oeyiIoHC3gWLmdCju2pUBucXqmQClB__N
+  name: DeDust Tonnel Vault
+
+- address: EQDZ4yPwODeNi22_Qjqx9HKkM5SvBX4qHBT0l19VPqBuzm0u
+  name: DeDust PX Vault
+
+- address: EQCwQyyYybKZj5-nVhOtpcM4BumLVSZJFeEY2EmmoM7VqIOC
+  name: DeDust GIFTSTR Vault
+
+- address: EQAJxbmwhwJw-FomFlt1RYukdeTltiCmWlsurQsQMRJhZfdB
+  name: DeDust NOT Vault
+
+- address: EQDK7GXQoAL5so_kUhe-pjl7GqXM2S_-rJcnEOPXIvjRu5Ii
+  name: DeDust DOGS Vault
+
+- address: EQANpZpQaQsLvddsbJgKc-aGt7bnihwPyLvqiDXp0d9Xw3sc
+  name: DeDust Major Vault
+
+- address: EQBUeOcBJgpm4sbtvaVt6-030UlgloHRuM27Qnbrn6dVpzgg
+  name: DeDust Mittens Vault
+
+- address: EQAA4t-PGavgWOCx5Wyd95vNhcyTQBDRHlkg_7r7lFVelj8z
+  name: DeDust POK Vault
+
+- address: EQA-X_yo3fzzbDbJ_0bzFWKqtRuZFIRa1sJsveZJ1YpViO3r
+  name: DeDust TON/USDT Pool
+
+- address: EQDyswfVhGlOue4_a9cAVuDSP0ldWP53jK2jL9qXfPWGhZP4
+  name: StonFi USD₮/pTON Farm
+  type: nft_collection
+
+- address: EQDxxg3-ybtsW-Ao4wZ0e14h8DHJNA1UaX2UT1smoiCGtXDS
+  name: StonFi EVAA/USD₮ Farm
+  type: nft_collection
+
+- address: EQC2k4zUjpetpK7slwMYBxP4SGqbW8S9m-hB_ZwcxIrvLVFr
+  name: StonFi STON/USD₮ Farm
+  type: nft_collection
+
+- address: EQDMBAR4-zMxgNihW31-v3ROXumImjEoqOMiSwkRdjzIYWZZ
+  name: DeDust COCOON Vault
+
+- address: EQATQPeCwtMzQ9u54nTjUNcK4n_0VRSxPOOROLf_IE0OU3XK
+  name: ARKENSTON NFT
+  type: nft_collection
+
+- address: EQAmNh-ny4GugFiv3KmtwpQxU36mzwO2UkMCvhNyzuB9HHuf
+  name: Omniston Escrow Minter 3
+
+- address: EQBmfQZpt5-6K0JSxC3-hIXfrfFHDGmt6S3OpDh_-7UYpoOF
+  name: Omniston Escrow Minter 4
+
+- address: EQBCAUfvMMSn-WHP0bKDs4wUVOK1r55OuHJIq25_QnVFCFye
+  name: Omniston Fee Vault 1
+
+- address: EQAAoyu0C-aMYGPVEoMfuAge2-meJWeO5KLJKrKWJAJAKXGL
+  name: Omniston Fee Vault 2
+
+- address: EQD5TIvGT6NxphRDKX9wRUkJOHyE0VTuTGdVSGA5N_b62naH
+  name: Omniston Fee Vault 3
+
+- address: EQCcJf2KFlH9xIx3dztytxxRFk3KQZKEYBr-f0nFIO1h3dvv
+  name: Omniston Fee Vault 4
+
+- address: EQDw5eLrxLnkFmw2QfSayJcjQ4kP2KdW42Sc3gSiCKhay5Jh
+  name: Omniston Fee Vault 5
+
+- address: EQCHPcEt9GxUrQ3IJO6d-UYEe4Q3Wq5RYsHiEGsYo6I3vzEC
+  name: Omniston DEX Bridge 1
+
+- address: EQAq6nFcjo76ZWEZfAejq589n0mM0_p1zc92zOwWQkybbJf3
+  name: Omniston DEX Bridge 2
+
+- address: EQDytng13j8F5ErF5jU2X3qxTYvdiDbbC6qJxrFXqSd54mkB
+  name: Omniston DEX Bridge 3
+
+- address: EQBlH85xUNSEqHhnKHzukdWh_Fj4WxnlqLukiT3g5q2waOkg
+  name: Omniston DEX Bridge 4
+
+- address: EQABT9GCyDI60CbC4c6uS33HFDwaqd6MddiwIIw7CXTgNR3A
+  name: StonFi DEX 3
+
+- address: EQACn16m9OrZ-mw186M4NlIpVP8Tb3q6SV9aX8NjSgVfJTo9
+  name: StonFi DEX 4
+
+- address: EQADEFMTMnC-gu5v2U0ZY8AYaGhAOk9TcECg1TOquAW3r-IE
+  name: StonFi DEX 5
+
+- address: EQAGV9vw11tKW2QOCYCXEmIdyufM3p5CfcgHcY9NiiBLfZGH
+  name: StonFi DEX 6
+
+- address: EQAJG5pyZPWEiQiMVJdf7bDRgRLzg6QR57qKeRsOrMO-ncZN
+  name: StonFi DEX 7
+
+- address: EQATvO_BXfkFocOXhlve01EZfsiyFjoV-0k9CLmpgwtzVtcN
+  name: StonFi DEX 8
+
+- address: EQAgERF5tvrNn0AM2Rrrvk-MutGP60ZL70bJPuqvCTGY-17_
+  name: StonFi DEX 9
+
+- address: EQAiLV677BgHNXEUuDJ3Cw8K5WOiJSO86xh8YQq2LthJEoED
+  name: StonFi DEX 10
+
+- address: EQAsa5p_UWxUDaU9n9bo3CAv2xRNrNFjadhm70JQAesdVt_5
+  name: StonFi DEX 11
+
+- address: EQAyD7O8CvVdR8AEJcr96fHI1ifFq21S8QMt1czi5IfJPyfA
+  name: StonFi DEX 12
+
+- address: EQAyY2lBQ6RsVe88CKTmeH3BWWsUCWu7ugQNaf5kwLDYAoKt
+  name: StonFi DEX 13
+
+- address: EQAz1D0ZUiG_9XCyjrJ1-xTx-CnmnQ3J3LMKQ7sZTr-XlNZP
+  name: StonFi DEX 14
+
+- address: EQBCl1JANkTpMpJ9N3lZktPMpp2btRe2vVwHon0la8ibRied
+  name: StonFi DEX 15
+
+- address: EQBCtlN7Zy96qx-3yH0Yi4V0SNtQ-8RbhYaNs65MC4Hwfq31
+  name: StonFi DEX 16
+
+- address: EQBQErJi0DHgKYseIHtrQk4N5CQLCr3XYwkQIEw0HNs470OG
+  name: StonFi DEX 17
+
+- address: EQBSNX_5mSikBVttWhIaIb0f8jJU7fL6kvyyFVppd7dWRO6M
+  name: StonFi DEX 18
+
+- address: EQBZj7nhXNhB4O9rRCn4qGS82DZaPUPlyM2k6ZrbvQ1j3Ge7
+  name: StonFi DEX 19
+
+- address: EQBd9vfWfn6MOqBYEEYFeyFqliOYln1znFklfp8B02zlS_Lq
+  name: StonFi DEX 20
+
+- address: EQBigMnbY4NU1uwdvzertV5mv_yI7282R-ffW7XZFWPEVRDG
+  name: StonFi DEX 21
+
+- address: EQBjK_kjY5R_DoyTRff109VzFrSlKFCC_gOOWIMtyEvCcv2J
+  name: StonFi DEX 22
+
+- address: EQBjM7B2PKa82IPKrUFbMFaKeQDFGTMRnrvY1TmptC7Kxz7B
+  name: StonFi DEX 23
+
+- address: EQBqgCTdrtSod76UrcOeALSiLCp3WuNIFQBQvyjjlQMvwLkc
+  name: StonFi DEX 24
+
+- address: EQByADL5Ra2dldrMSBctgfSm2X2W1P61NVW2RYDb8eJNJGx6
+  name: StonFi DEX 25
+
+- address: EQBzkqAN4ViYdS24lD2fFPe8odHn2rUkfMYbEJ88EBKBAS1b
+  name: StonFi DEX 26
+
+- address: EQC67o2-2UzR1cJFrUGL5M7OAnLgG8oY_tHaTgGmR63LQNV-
+  name: StonFi DEX 27
+
+- address: EQCCdNmj4QbNjrg_PM-JJE-B9f_czXLkYmrO7P9UkA6tt95m
+  name: StonFi DEX 28
+
+- address: EQCRgwuFbPRR7TGodkJwbjiBtNtb0hfzJIliV-5kY6lKr_18
+  name: StonFi DEX 29
+
+- address: EQChoROpuUM4cpN6IRzqNTrkP9iVZHYoHgxMABDVU28vlUiG
+  name: StonFi DEX 30
+
+- address: EQCiz74FCV2lYlvFPEYhL3Jql8WwIO7QvbvYT-LQH0SmtCgI
+  name: StonFi DEX 31
+
+- address: EQCpuYtq55nhkwYDmL4OWjsrdYy83gj5_49nNRQ5CrPOze49
+  name: StonFi DEX 32
+
+- address: EQCxkYVQcfXKw9uJ-MMtutvR2Cu0DVCZFfLNBp6NwXgO8vQY
+  name: StonFi DEX 33
+
+- address: EQD11suHkrO_1Mb5IIdYFx5ZPy38MuHoeHx6dA-QRaD8w0UJ
+  name: StonFi DEX 34
+
+- address: EQDAPye7HAPAAl4WXpz5jOCdhf2H9h9QkkzRQ-6K5usiuQeC
+  name: StonFi DEX 35
+
+- address: EQDBYUj5KEPUQrbj7da742UYJIeT9QU5C2dKsi12SdQ3yh9a
+  name: StonFi DEX 36
+
+- address: EQDQ6j53q21HuZtw6oclm7z4LU2cG6S2OKvpSSMH548d7kJT
+  name: StonFi DEX 37
+
+- address: EQDTb1w1TCohFqnNcyPrrbbBJQdAwwPn8DbCoaSUd0S5T4fB
+  name: StonFi DEX 38
+
+- address: EQDgebEMA6yriI7SMffE65DIVA9rzSRmfGV_gy3ylIhLicY8
+  name: StonFi DEX 39
+
+- address: EQDi1eWU3HWWst8owY8OMq2Dz9nJJEHUROza8R-_wEGb8yu6
+  name: StonFi DEX 40
+
+- address: EQDkncuJ267Py3EmL2XAN7YsSNQMUu8u-GHsW9jVljcH8fr5
+  name: StonFi DEX 41
+
+- address: EQDwyjgjnTXJVPjXji3OPtUilcCjceGVQOLGwr9_sRLjImfG
+  name: StonFi DEX 42
