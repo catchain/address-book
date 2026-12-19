@@ -881,3 +881,48 @@
 - address: EQDgR7jZy9D88IBC3dK4qEJjb9D8WmfCbL9v-4Fjsjzm7cpq
   name: NFTStore Usernames
   type: wallet
+
+# Marketplace contracts from tonkeeper/ton-assets
+- address: EQA51jCD5I9GRS_4oEzQ03M6kMi-KZqllRtidBdZssF-DjDh
+  name: Getgems Deployer
+
+- address: UQAU3DZ_-JvjTMU7RmvCix6rHPNz4QqyAjrtQNqbdHPl9rjz
+  name: Predict with Polymarket
+  type: wallet
+
+- address: EQBDlg6XDpk4DTIPHd10xzKMwIfWy0Gy5RgTb8Vumr2OoSES
+  name: Marketapp 2
+  type: wallet
+
+- address: EQCYCA-47lALps90xoFFIPVznOsiHlWVKF3cEDChKgP3JYEf
+  name: Marketapp 3
+
+- address: EQCpwa0v6lvGA01uKGfsW1CK1Nd59aO_xVFGGHPy7JTghHTB
+  name: Marketapp Proxy
+
+- address: EQCXKnbyYLT7JW6IAP26UfL-NYXW4sQ1nhl6FuHm2tA0pFFw
+  name: Marketapp Deployer
+
+- address: EQA7Bt7ZqEXypqksFR-lEdA_oB0xf6ePm9H7aBacJXCDoW9u
+  name: Marketapp Gift Minter
+  type: wallet
+
+- address: EQBEg5lOBRAkGIUOV6mZUnMdVbviggaD92gOkmavd1K6HYFT
+  name: Marketapp 4
+  type: wallet
+
+- address: EQB0CpW6HNTKbRoM4u8AsipV8Vq2YXa25O8A6uf8mdFWeDf6
+  name: Marketapp 5
+  type: wallet
+
+- address: EQBf5giqkrPH1nAJRfP3liZ5wQbnhWpu6_jT8PhQNLOBZXyQ
+  name: Marketapp Username Minter
+  type: wallet
+
+- address: UQB-Hrmv-kLBPHWlDTOz2wScriCJugqA3GwwSGUmEIUfGift
+  name: Thermos 2
+  type: wallet
+
+- address: UQDHCN7ac3VhrjVfygFLI6J01HJ42ggyzVQvlNLd2-HeliqS
+  name: Getgems Gift Minter
+  type: wallet
