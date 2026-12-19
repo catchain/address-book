@@ -145,7 +145,6 @@
   type: wallet
 
 - address: UQBe-OxgGw8mHgBpbafhc652p7eLgp8dqEwFU8mKh5vsLyt5
-  type: wallet
 
 - address: UQAVGoM9kvSkLKWYV9Yok18b8LpzyQ0Vp2S_Qpgu19K2WhQc
   type: wallet
@@ -160,6 +159,7 @@
   type: wallet
 
 - address: EQCZZNkBYeB4jTKGIsWbE_SV0LX2uzfxsmvGKFZpbnPC5sDT
+  type: wallet
 
 - address: UQBXeL0tDxSn9ofqrnfSRJDUc4GR1Jj13rG8DdEyziOk7pGn
   type: wallet
@@ -174,13 +174,13 @@
   type: wallet
 
 - address: UQD9FHnDxAOWM-8JEODWbHeW0XEPXDs3WpyEpja2ofJfqabL
-  type: wallet
+  type: jetton
 
 - address: UQAIzTnzG-9SKoxtzNXEsbWZpBzixESsZ1UoqYj84btC-nf4
   type: wallet
 
 - address: UQC1mgYAUhDEP6iUk6QDnESKTDx5pveqvQ6iu5w8JQ4ZTjcw
-  type: wallet
+  type: jetton
 
 - address: UQDtJi4jzmmnj9q7oBmgounQZd_iTOMoOOm6wRiR0fSX0y_Q
   type: wallet
@@ -219,7 +219,7 @@
   type: wallet
 
 - address: UQAq_02MmXZhcoUvLh_KruQmM6yMRSe3gR6ZORkYthSckp3z
-  type: wallet
+  type: jetton
 
 - address: UQBGfQGp4hA7f9zXfPlGfPoLFYC8Cy7fjgbIaHOIblpSyCxh
   type: wallet
@@ -347,9 +347,6 @@
 - address: UQDZ61x_DTJw2avL3s2U47zfnp1tN3F7YvzxaVRBkc4lfh-_
   type: wallet
 
-- address: UQBMRR25uY_mWI3Dsx3CaQAg852WuyEPRo7qSAEkq8sW_V8C
-  type: wallet
-
 - address: UQCJDYmsMzXCcGucs8gNEZ8XAwu6hB85fo1-mnccIHjqxQ9C
   type: wallet
 
@@ -417,7 +414,7 @@
   type: wallet
 
 - address: UQCY1dXQI7a8dFBPP7mtGJ04ORAAb12V4fwusZoSZruB50Lj
-  type: wallet
+  type: jetton
 
 - address: UQBF9imJZfFU9CcKAprKpniMCrp0Dlf6ofhjk-MWxslsjTvH
   type: wallet
@@ -485,3 +482,4 @@
 - address: EQDBWSrToBluvkgszANfQZ61WZVMnvM9geaVb0xXatnUJnbp
 
 - address: EQBAT1322xxPMmgzd-7nsJCvec2oCsUekMqjSvCctNfoLNRn
+  type: wallet
