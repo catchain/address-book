@@ -892,6 +892,7 @@
 
 - address: EQBDlg6XDpk4DTIPHd10xzKMwIfWy0Gy5RgTb8Vumr2OoSES
   name: Marketapp 2
+  type: wallet
 
 - address: EQCYCA-47lALps90xoFFIPVznOsiHlWVKF3cEDChKgP3JYEf
   name: Marketapp 3
@@ -904,15 +905,19 @@
 
 - address: EQA7Bt7ZqEXypqksFR-lEdA_oB0xf6ePm9H7aBacJXCDoW9u
   name: Marketapp Gift Minter
+  type: wallet
 
 - address: EQBEg5lOBRAkGIUOV6mZUnMdVbviggaD92gOkmavd1K6HYFT
   name: Marketapp 4
+  type: wallet
 
 - address: EQB0CpW6HNTKbRoM4u8AsipV8Vq2YXa25O8A6uf8mdFWeDf6
   name: Marketapp 5
+  type: wallet
 
 - address: EQBf5giqkrPH1nAJRfP3liZ5wQbnhWpu6_jT8PhQNLOBZXyQ
   name: Marketapp Username Minter
+  type: wallet
 
 - address: UQB-Hrmv-kLBPHWlDTOz2wScriCJugqA3GwwSGUmEIUfGift
   name: Thermos 2
