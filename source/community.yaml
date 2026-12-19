@@ -881,3 +881,312 @@
 - address: EQDgR7jZy9D88IBC3dK4qEJjb9D8WmfCbL9v-4Fjsjzm7cpq
   name: NFTStore Usernames
   type: wallet
+
+# Telegram Gifts collections from tonkeeper/ton-assets
+- address: EQAoJw7BpOcBD3y9voMuEQ-qhS3K4gtM-6EePLxkzk8iSifX
+  name: Snoop Doggs
+  type: nft_collection
+
+- address: EQBIj0uF-qIASqv6qIvcTif2wKSdt4WQc4mcoBywNp5GntuG
+  name: Instant Ramens
+  type: nft_collection
+
+- address: EQBUvskEvmWdp_V6HX-2Tyfp4mFSzMzdg9TaUz6zKVz6Ov3f
+  name: Ice Creams
+  type: nft_collection
+
+- address: EQAo_snApDDqF6GKV0xe_T5oe28r842gJtgmkgPMhX0-dRkh
+  name: Whip Cupcakes
+  type: nft_collection
+
+- address: EQCwEFfUbbR-22fn3VgxUpBil7bwBQqEHm7wgQYbWY9c08YJ
+  name: B-Day Candles
+  type: nft_collection
+
+- address: EQCgaTxb2wA_3Bi8Ec4FFNu8CauoHo0VPpnwxdrhAgOrOXvA
+  name: Swag Bags
+  type: nft_collection
+
+- address: EQB1ATaKGNYk6T5R2cA18BOF-KB_idaKKigwYI2jtjWuLg8n
+  name: Happy Brownies
+  type: nft_collection
+
+- address: EQDz_VecErEBTLOTiR1tq0VS3lZuHHqhYmhZbthcrbFk7ztK
+  name: Xmas Stockings
+  type: nft_collection
+
+- address: EQD1YFp12AGEgX6C3uiWh751EcRxPZo6GtBmHziY29jcbQzS
+  name: Pool Floats
+  type: nft_collection
+
+- address: EQBBLRFtC_3PLxNpWX5nfchwapk7eWcG3dzKoxbV6cWzqROo
+  name: Pet Snakes
+  type: nft_collection
+
+- address: EQCZ4-h65iTiWDPRPcLlS63gbcS40YBadEFLA4W-iIWUZld0
+  name: Spring Baskets
+  type: nft_collection
+
+- address: EQBbUKx5CalEly2TekDNeFbv4e02pj6xsAqXZP0X_AprKj4I
+  name: Snake Boxes
+  type: nft_collection
+
+- address: EQAXHW9KVYYgDmLaUNcgzNPZ4WKGek97-ldsd0fPUHg4K7SU
+  name: Clover Pins
+  type: nft_collection
+
+- address: EQBV5XozKA0e06Z5y6eL7pWrUUpEolbPhNdcNS0K4ZDk1jCs
+  name: Mood Packs
+  type: nft_collection
+
+- address: EQBjzdi27ZI-Re93OOIia0m7YmUU8d8ubJNsStZTc7qNJnOv
+  name: Mousse Cakes
+  type: nft_collection
+
+- address: EQAUffQWl09_yhXDTp8oN13Px8ygPm0xcyNGhHOiONV-x3om
+  name: Fresh Socks
+  type: nft_collection
+
+- address: EQD9z87hRZAV7C2MV1gk39-bSg5Yfs2EdMr9HfK81IuB2Rlc
+  name: Faith Amulets
+  type: nft_collection
+
+- address: EQDIruSTyxvq60gUH8j2kkj3qzoBrBaJy9WkKbeNNRasWe4j
+  name: Stellar Rockets
+  type: nft_collection
+
+- address: EQBSIId7sMmlqN8oBGaMNtUeuaLeSQPUR1ByMwpnfWL3hhZq
+  name: Input Keys
+  type: nft_collection
+
+- address: EQA0EzRYX5wm_q46_NX8b7EYhtOkXfXgsr06ETbov1a7StZl
+  name: Pretty Posies
+  type: nft_collection
+
+- address: EQA72Uevr_MHvzYwSCHJUK-uC6kd-w8kbxzhJ49WIiG-o6CD
+  name: Snoop Cigars
+  type: nft_collection
+
+- address: EQCeTSJOPXP_SSvOjILY-kui4bGHUmsa-U7TXP4DjUANTl4s
+  name: Jolly Chimps
+  type: nft_collection
+
+- address: EQA2lHcvZWW_bN_2NMKrkEUv9xz6fx8wTE5upa8u1neZb6hJ
+  name: Lush Bouquets
+  type: nft_collection
+
+- address: EQAwzubeoJwnqmmBuTPpnUSurRzWPB8ERzcfzx55Z2YjE0jx
+  name: Jelly Bunnies
+  type: nft_collection
+
+- address: EQC7oPa-gJDZ6JRwW0WW4WH_Vjn7ioKmfDdFItD7nYFGdbuU
+  name: Moon Pendants
+  type: nft_collection
+
+- address: EQDycOgkLwcfPDokh8q-2DIUzVhPetdFuZmwrFYFP6i1nZ_u
+  name: Restless Jars
+  type: nft_collection
+
+- address: EQC-ZdsouFU-xMa509yP8kzKceZnGV7lSQskxima1Mr3iDYB
+  name: Victory Medals
+  type: nft_collection
+
+- address: EQB5P3ZP2PjLION52Y1SNAux1do4-ZOqMWotXS-fdMpqHcCH
+  name: Holiday Drinks
+  type: nft_collection
+
+- address: EQC65Yy6N04vHoeCJ0yo4qll5eu-ZaWbS5nxsdilxymhmSus
+  name: Hypno Lollipops
+  type: nft_collection
+
+- address: EQCBcMPpEjKJysTb534Nvt3FXQgkzVyhaaBDIyrcaKD1PsFF
+  name: Joyful Bundles
+  type: nft_collection
+
+- address: EQDx-SqQEhP9Rzfi2cqdehTVUvQbArsUz1X7t-ul8IiKZpYb
+  name: Big Years
+  type: nft_collection
+
+- address: EQBM3U1twWjI_vYUaPdFkzZs1q9c0orHhQjx0m2Xa9ljgTqY
+  name: Money Pots
+  type: nft_collection
+
+- address: EQBAXR68f1UgRhToFR_bXY1zPJy5O6sm2St0CRTo92BTxGiH
+  name: Star Notepads
+  type: nft_collection
+
+- address: EQAaTIR7oJyowDiumYLVN0oe61kGE3I6EPEn7WgHPGuWAeCy
+  name: Santa Hats
+  type: nft_collection
+
+- address: EQDaj18cd61VLZHCHsM7sKbfxBudD3gaSfcN02olVnQ3BCIB
+  name: UFC Strikes
+  type: nft_collection
+
+- address: EQB6AtBPOuTtQml8oSA7X8ZqJ5QmcOYYqoz92sQYXGUQrxyB
+  name: Hex Pots
+  type: nft_collection
+
+- address: EQDpxJ6VAwUA-tX6w8ACnoAJLrP3hKWmieBl71uv1_qKRD3x
+  name: Bow Ties
+  type: nft_collection
+
+- address: EQAPNu648fe_uqUoeH6V_-fIDJYea_5Xu2rXn6iZFil49bMY
+  name: Snow Globes
+  type: nft_collection
+
+- address: EQAkqbUwkuFy5sgkgXEGSr9WSxnbslVCc25Ri9BfAEIzXFU-
+  name: Sky Stilettos
+  type: nft_collection
+
+- address: EQAIM-5QzZGXYTSZR1RGeT2g9rNpYmNPQ09_HtvaInHaTyPX
+  name: Snow Mittens
+  type: nft_collection
+
+- address: EQDjBdu3zS-JT94OwIup4KVNaQjxDzGcIPRJ24Ha0Y8jLw83
+  name: Valentine Boxes
+  type: nft_collection
+
+- address: EQADvJxMxCHA7fRlYjoceBORf7RwKs0rzjVaKepQACMnZzG7
+  name: Top Hats
+  type: nft_collection
+
+- address: EQDr4xn5_GoCzDxhGJMek7fv3nm6W7bhRvlDSBjcNZul52tZ
+  name: Record Players
+  type: nft_collection
+
+- address: EQCWh1lPltyTwCWxCXm4umL5tPZoXR8kTIcT-pd0JqoadLHo
+  name: Diamond Rings
+  type: nft_collection
+
+- address: EQA0JBiVCjdgqkiHiYmIgTUBbZI6mNbnSymqf0HFC7FhxpuT
+  name: Cupid Charms
+  type: nft_collection
+
+- address: EQDsiZuliQn_FTUeyCVaVhojljY7LmimdUtJK1SntGTzff5z
+  name: "Khabib's Papakhas"
+  type: nft_collection
+
+- address: EQCNsmpHqRSY_Dxnyh6P0MMO7zcABf8sVvG0wr245pBzO3B3
+  name: Voodoo Dolls
+  type: nft_collection
+
+- address: EQACcQpR2fmdeENWdE2YGQWHVxSTyA8Zq4_k7rk_IaxCRXNe
+  name: Vintage Cigars
+  type: nft_collection
+
+- address: EQBI07PXew94YQz7GwN72nPNGF6htSTOJkuU4Kx_bjTZv32U
+  name: Swiss Watches
+  type: nft_collection
+
+- address: EQDqHwSzU4I_U44vSM9EDP4HGGKWy9yWjbzkpCa3K8iMBEVD
+  name: Love Candles
+  type: nft_collection
+
+- address: EQDCPq7QSUvCmq7kBhmDulxVdeFHKFc1wT9MQxnesanl1Hql
+  name: Low Riders
+  type: nft_collection
+
+- address: EQBcNxMCTyEHkcQ5cK3fO_3Ebjf6JcA5JJ_OJV4npDN-604P
+  name: Sleigh Bells
+  type: nft_collection
+
+- address: EQBaOL8mH5YywkXjkps65X1OLPNH7pns4YcfLmaVpFaoNKZn
+  name: Skull Flowers
+  type: nft_collection
+
+- address: EQCEVLBbgzL5Ih9bzMkneLi68xzOelYN3NEugm_4gZTpuAFP
+  name: Ionic Dryers
+  type: nft_collection
+
+- address: EQBdlKhLzezYFMCWSWTCnhpKC1uyczaBUOj3EtPjcatUsTrC
+  name: Mad Pumpkins
+  type: nft_collection
+
+- address: EQBayCY2wZwrVBExNfLL8v9K0mHNmrQTntZldgpYiRwB_QKK
+  name: Neko Helmets
+  type: nft_collection
+
+- address: EQCE80Aln8YfldnQLwWMvOfloLGgmPY0eGDJz9ufG3gRui3D
+  name: Loot Bags
+  type: nft_collection
+
+- address: EQDTro-ogJbS7o-OBD6bt2NysPt7SnGm5zfuRXGB1nE_rbGa
+  name: Kissed Frogs
+  type: nft_collection
+
+- address: EQAIwEMO6wB8Iby8Va0EQGPkDWcVc6uUmMOfXmEyqZmM93sl
+  name: Rare Birds
+  type: nft_collection
+
+- address: EQDvZ_9Z3tJ9k6eELLtTeuQAz4yOOWyYFZfzqNv2dGJiHvrF
+  name: Westside Signs
+  type: nft_collection
+
+- address: EQARIAumGWBmKSv2BoMxtunCEFybIn6nimCq_laeqkD-AVSk
+  name: Bling Binkies
+  type: nft_collection
+
+- address: EQAOYYJib8K6-91TjeOYRbWEtbtRJHXKoWltnULwdaqd7mR5
+  name: Electric Skulls
+  type: nft_collection
+
+- address: EQCMBgeRNOjZo6A_GpF4G66VTA8V4vpSitIZzJP3Qz4ZO5YM
+  name: Bonded Rings
+  type: nft_collection
+
+- address: EQCt2C3yCRNX267B3l6h1QsU6agm4ZgTAb7NpVGiFKlBXOAA
+  name: Genie Lamps
+  type: nft_collection
+
+- address: EQA2RI7XvIs9wJQKrxkTb7YtpeUuaD-p0eT5uBe4bkcGT2bd
+  name: Artisan Bricks
+  type: nft_collection
+
+- address: EQAqtF5tZIgNZal80ChzdPMvZCN8OEbJCVJPn_0xNPghQJPW
+  name: Gem Signets
+  type: nft_collection
+
+- address: EQAtFU9GrGfix4UG9DOivN58QxvgBJUaAZ_pdZBZCmbhKo4P
+  name: Magic Potions
+  type: nft_collection
+
+- address: EQCZxxFMS-y1hcGADL6EPB7usNstQqD9u-yBaYpXVVMr75NF
+  name: Mini Oscars
+  type: nft_collection
+
+- address: EQAZjuUJmbP-V4Ryowjexh7bIcdNrrojr0WKSpdggB0zbst5
+  name: Nail Bracelets
+  type: nft_collection
+
+- address: EQDeX0F1GDugNjtxkFRihu9ZyFFumBv2jYF5Al1thx2ADDQs
+  name: Mighty Arms
+  type: nft_collection
+
+- address: EQAlROpjm1k1mW30r61qRx3lYHsZkTKXVSiaHEIhOlnYA4oy
+  name: Heroic Helmets
+  type: nft_collection
+
+- address: EQBG-g6ahkAUGWpefWbx-D_9sQ8oWbvy6puuq78U2c4NUDFS
+  name: Plush Pepes
+  type: nft_collection
+
+- address: EQC4XEulxb05Le5gF6esMtDWT5XZ6tlzlMBQGNsqffxpdC5U
+  name: Heart Lockets
+  type: nft_collection
+
+- address: EQBlBJ4n01pmYez5VPd8Wo598s8agbQCyVOjucXKxLDAi9r7
+  name: Chill Flames
+  type: nft_collection
+
+- address: EQC212djrq0gglQXi8MSFX1bcw4LHw3Es62lKvt1lZzzsYuF
+  name: Timeless Books
+  type: nft_collection
+
+- address: EQDc08YxzZWtlKAohSybNc3kXAkAPPtHch-jY_E6KMQ3b1mn
+  name: Vice Creams
+  type: nft_collection
+
+- address: EQDLda715GocP1sYDkCecPhO7eFNsNvARD4pumbGSan96wvZ
+  name: Surge Boards
+  type: nft_collection
