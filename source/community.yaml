@@ -893,7 +893,6 @@
 
 - address: UQAhE3sLxHZpsyZ_HecMuwzvXHKLjYx4kEUehhOy2JmCcC1W
   name: Old Ecosystem Reserve
-  type: wallet
 
 - address: UQB65QVsP9lAb5u758cInNTECAHZB1SGy-23zhLfEZ6s8f8A
   name: TonAPI Main Gas Proxy
