@@ -1381,3 +1381,1210 @@
 - address: UQAbKzoVl1dvGhzKz5YCDTc7E2uVnSea3DcGIgAsAe1TlNSj
   name: Bitstamp
   type: wallet
+
+# Exchange wallets from tonkeeper/ton-assets and ton-studio/ton-labels
+- address: UQDd2gNTRcIsgdUgf0DYMVcpxZuV78hegZ4D1tIj7xLKTwWn
+  name: Arkham 1
+  type: wallet
+
+- address: UQDT3cimS92wrKXrc7U6quPIM1ose_N5-R4U5byIUDHkF8pt
+  name: Arkham 2
+  type: wallet
+
+- address: UQCsYKAaJE07Pw7EBXYsYx2JvpiGFGsC0xK2GOHBejjyfFJH
+  name: Arkham 3
+  type: wallet
+
+- address: UQAbpbxi3wt1cDYwo5zjy-l3a8Q8ntdP3ASZxIONnJxd_qaZ
+  name: AscendEX
+  type: wallet
+
+- address: UQDGHWeh29RfWR4Q7at50Ek-1UWY3nz6_C3TCdSYklQdft88
+  name: AvanChange 2
+  type: wallet
+
+- address: UQBssB599j99ocQo1LtGCJGxu8xdem-RgFyCA2zPlnpUdP_W
+  name: AvanChange 3
+  type: wallet
+
+- address: UQDnoBJ_tLtljEvK0u0V50apyM8UbPYP3ByBWc3egOiMdWxQ
+  name: AvanChange 4
+  type: wallet
+
+- address: UQA88muS77Nxb7PcGXilhZn6k3HEbaAUF6mS5NlLOzcjhtta
+  name: AvanChange 5
+  type: wallet
+
+- address: UQDGw4nFWRpU8SiVI8UukLjwTr08wYYtvzMkiKX2oEtO6iDQ
+  name: AvanChange 6
+  type: wallet
+
+- address: UQDofKvP5G8b3617ySgNjIgxiHZKLXJiM_w33xgTSWuGrYJg
+  name: AvanChange 7
+  type: wallet
+
+- address: UQA-B8bcDEegRwp_cIrrWrFjHxCGScn69h7XWPgkoXGSImAV
+  name: BC.Game
+  type: wallet
+
+- address: UQDh0IFe3M5hBWA44bLOLEsZmf7_8cjoYR8C10aKAzFq1gAu
+  name: BFinance
+  type: wallet
+
+- address: UQCaWCwjJmuOpH63ERijwEDUKyMLImb-z_4tPNOQwJIsNZuT
+  name: BigONE
+  type: wallet
+
+- address: UQD5hzUJ3lovl_eygF9feq-rRH9DyR51HMjvq8bS6gnXijxq
+  name: BingX 1
+  type: wallet
+
+- address: UQCGZhko0amk3vYUGxrVvyyEbgmkmQH2eTnOInVbJlvamzSW
+  name: BingX 2
+  type: wallet
+
+- address: UQA7Gy_WcoAeBQX2cLZoyK0UggR6uJi2F_bVfjpupbMemIAL
+  name: BingX 3
+  type: wallet
+
+- address: UQCf5Vv1OqJOU6e99JYdYwRhEKn5GqzuLEKzJKEC92zwgIRy
+  name: BingX 4
+  type: wallet
+
+- address: UQAcTZcOiHkdYxm48iGc0JvpT0ol_kHi9j8haoZLiaxAO6zG
+  name: BingX 5
+  type: wallet
+
+- address: UQB0PZcC1m2DSV8z8IiRok4WXqCnky2WdU8sF59EN4PCpK1k
+  name: BingX Gas Funder 1
+  type: wallet
+
+- address: UQAYXrXJuTlD0qE9tVaxVxu24a02Zy62U2Gz8txKWySilXp2
+  name: BingX Gas Funder 2
+  type: wallet
+
+- address: UQCPPiMQG_bj1-C3oQzfsufaCQQiBCvNcPoMnsrV3pO9xrDg
+  name: BingX Treasury 1
+  type: wallet
+
+- address: UQDIv0mSHnXxE6C_CTIZXRkricGJwpUNg5PXU3BaZW1nFhqB
+  name: BingX Treasury 2
+  type: wallet
+
+- address: UQBFmHGBV9b-StaWQ8g1DmydUEZWkidiBLI5ea9aonrciuez
+  name: BingX Withdrawal
+  type: wallet
+
+- address: UQAAtAK3ieVibhxhtQxdviAkQm6S8WwML7c1OW35YEa1-kX3
+  name: BIT 1
+  type: wallet
+
+- address: UQAA7moTrXANKsAr-jTvXjfk1NxNTsYjDs-rupcCwSt0Tcv3
+  name: BIT 2
+  type: wallet
+
+- address: UQCNQvXY8EYtFUGpiujfDhXrlEtvx136qWOOQebCcK91THTC
+  name: Bit2Me Deposit
+  type: wallet
+
+- address: UQBYLZeiMv6nI46mRMkDe2Z70g1tMPGkXEwkVNwysLVrKhOu
+  name: Bit2Me Withdrawal
+  type: wallet
+
+- address: UQAsVHlzGYN7TG0BT8mRwajUKU39TWzsSTfjcPHyfbBCP3mX
+  name: BitForex
+  type: wallet
+
+- address: UQAkKBTk1NuRH9wuy5qJFesfCoZMvZXa2NV9mCet3t3nd1TC
+  name: Bitget 1
+  type: wallet
+
+- address: UQDJlZqZfh1OQ4PY2ze4bSEBznjc8fGzkE2YiP5XLvDv1JNr
+  name: Bitget 2
+  type: wallet
+
+- address: UQCnRoi95R9jLVrPONxTWEMMCuIlHBsYZjYZW5JwtoecbUS_
+  name: Bitget 3
+  type: wallet
+
+- address: UQDN9_DXwJA28GQnLjxCntVwvknvKes6c1tku8F5FQc3Mhut
+  name: Bitget 4
+  type: wallet
+
+- address: UQCe6OZlNFHXWBai5V3CzYsdO68yZR2GMdMYWO6NJ1wYi5PA
+  name: Bitget 5
+  type: wallet
+
+- address: UQDAflHltpSTd1j0X0ADBxyE9MSmi9sWiiLD1si4nNYYb-9v
+  name: Bitget Gas Funder
+  type: wallet
+
+- address: UQAXl6XExQorMSzpkn_28S79OwtY_zEURRGMLS5kMStdeVQl
+  name: Bitget Withdrawal 1
+  type: wallet
+
+- address: UQAzZQL6-D71tTLTFbpxRQtmHJDoP85k2Lwf0r9kLzVV2Qm3
+  name: Bitget Withdrawal 2
+  type: wallet
+
+- address: UQBggwBbNUqxxHhaqM6Ck-5cnBgukkjyfpyQdPNcFjQgg1cM
+  name: Bitget Withdrawal 3
+  type: wallet
+
+- address: UQDi0d8gazctsfO4kOYNGFtnqgyfG2tv9goFCRyMAbQKxJ3y
+  name: Bitget Withdrawal 4
+  type: wallet
+
+- address: UQCzCMf5tPWW9iUBdYhZclSYcbBccO02Gf1ak5QB7qly5Dbg
+  name: Bitget Withdrawal 5
+  type: wallet
+
+- address: UQDpwKJP-qaqTyKIkOca6VUL_FOmxX5kO8McJA4YcnrBzgHn
+  name: Bitget Withdrawal 6
+  type: wallet
+
+- address: UQBXPf6ZSQoEFwPpd-RyQTXFuL6gvqZ4OWEiR0UcqdXEy1G3
+  name: Bitget Withdrawal 7
+  type: wallet
+
+- address: UQB6DclNqfSLlo37h7441Pq3KGKI23oE0wgf7uF3N22QiZu-
+  name: Bitget Withdrawal 8
+  type: wallet
+
+- address: UQCHhe9euw_STGkR0Q9DwAlh6XSPpUKXoaxRfjxf52uwvjxE
+  name: Bitget Withdrawal 9
+  type: wallet
+
+- address: UQDeJRmlJ95-HUwQKL23TgIrKKbjcOT-w_wn2NlxMI-Zu_Vz
+  name: Bitget Withdrawal 10
+  type: wallet
+
+- address: UQAGR25YDiUNCr7Fw2WnEYM0g8WB1XuQi-N9Vr2w4zjDEkX8
+  name: Bitget Withdrawal 11
+  type: wallet
+
+- address: UQAhO2gEwgghNaSoA9qOOzDP7VGu6a8q0hADNLf0cR07zJnu
+  name: Bitget Withdrawal 12
+  type: wallet
+
+- address: UQDeqQoL1Ccs5HLrdWVtZFFZk8_FlMeWeNaJHVixDAuKiyLh
+  name: BitGo
+  type: wallet
+
+- address: UQDny_JvDisllMdoeGfLiEomzgnLXkJWNr-iJrM5bJgfl5zG
+  name: Bithumb 1
+  type: wallet
+
+- address: UQAgwJ7indtu5P4T3fFgcUDz0kmcAjg9X8saxcVFHS71bKCH
+  name: Bithumb 2
+  type: wallet
+
+- address: UQCkxCMO6c4qlhtDFeqsgTLxYSbpEiILaqiEiZn9h39OQhUK
+  name: Bithumb 3
+  type: wallet
+
+- address: UQAdUt0wKPExTxqRMGIlzOkcOeadCO0R_2NqepjhF2UtFBC_
+  name: Bithumb 4
+  type: wallet
+
+- address: UQDByM-88YEJtGq4UTZx3FOgZFZ6URHPYD11wf9AcBrajchg
+  name: Bitkub 1
+  type: wallet
+
+- address: UQBo9xpivx316AAtAwnkCQFMtxFHoBXvPp_qvOCg3ieOXcHM
+  name: Bitkub 2
+  type: wallet
+
+- address: UQCi-sp63-vVxZcBCNH3kGXO8ysMFD-xNIkGa2hM3X7pXCoH
+  name: BitMart Deposit
+  type: wallet
+
+- address: UQDdNkQb9KqKam7P12Pv3h64Ldhr3PsUVrRf9Lc_h2VxhPeC
+  name: Bitpin 1
+  type: wallet
+
+- address: UQA00C9oip9TkHbFdYgYGi149vhFPfdZyxYuWmHo6dD1mhxY
+  name: Bitpin 2
+  type: wallet
+
+- address: UQDBTOXXclOb4m_eMVpQWh4FFBBOdu73dvC4ReV98FV920B8
+  name: Bitpin 3
+  type: wallet
+
+- address: UQD6yP_Lb4lXKhIy1Z6RxlkJrkCGY_0s6uzTXzW16dZw9I7C
+  name: Bitpin 4
+  type: wallet
+
+- address: UQAOuxePJqWe3rZZ3PWcbj1FdG4XuaPhSahAPoLJM3ZDpSix
+  name: Bitpin 5
+  type: wallet
+
+- address: UQCXMfLHqUFFft1Yb2o2ax862iofNPnF_l4U2JByM-nRKLbC
+  name: Bitpin Withdrawal 1
+  type: wallet
+
+- address: UQD2FXQ479dnUK_Keg4FxTDYMn8Drf2QyghwMJKfO4Qj__N-
+  name: Bitpin Withdrawal 2
+  type: wallet
+
+- address: UQCC_mFH94cDlv4646XncwQEub4BWztG57Aoam1IynCLBjgt
+  name: Bitpin Withdrawal 3
+  type: wallet
+
+- address: UQAXhGlA1gdX-eqB6ClephUjdHSxfNj0Mt9fnCw8zl1XtsK9
+  name: Bitpin Withdrawal 4
+  type: wallet
+
+- address: UQCeInqNLz1VHjTCcvM3T6teHaIyNaU5XhnLoHZ6POLNphwK
+  name: Bitpin Withdrawal 5
+  type: wallet
+
+- address: UQCLuOIWoQhsy5BNByjDJO0Bq9PgjLk6OlQVoXBxWMxxdUO2
+  name: Bitpin Withdrawal 6
+  type: wallet
+
+- address: UQBKHCU0c_B6xnoh6MQtkwBK2lrSm4dKNx2PCdGL339_jXCD
+  name: Bitpin Withdrawal 7
+  type: wallet
+
+- address: UQDO7WMPUTsJltcwfBTUlQt-CMBtVp0TNMgJpnNoZvMBblp4
+  name: Bitpin Withdrawal 8
+  type: wallet
+
+- address: UQBEbSJsapSoQAEyxfOm85h7b14goJZbpZ2MgJgizyBOhAkS
+  name: Bitpin Withdrawal 9
+  type: wallet
+
+- address: UQBA-iK2BZr0HhNpecf_R4Zhvl-0RkoyjCpSowBinhj9MzuM
+  name: Bitpin Withdrawal 10
+  type: wallet
+
+- address: UQBKQR75yf4KrcAI7SgFM7R3TnGpQCyhDVOKkdASwVSgY03Y
+  name: Bitpin Withdrawal 11
+  type: wallet
+
+- address: UQD9iEYZ_skocpRB6IyhOGUs0VWolVn7ugtfSlFkd3qw314E
+  name: Bitpin Withdrawal 12
+  type: wallet
+
+- address: UQB4cksW12Ui45pPst8ybXp3FAz6J8xVVFkQnSsdIhShZsg9
+  name: Bitpin Withdrawal 13
+  type: wallet
+
+- address: UQA81a1UsZCnHKq5hLDyEON0LH8hR7fpBzN318a0cAFzYham
+  name: Bitrue
+  type: wallet
+
+- address: UQCF7mXfJqcpOop2gRHWQvHSBRLi54jftn50MzjmvaFemyto
+  name: Bitso
+  type: wallet
+
+- address: UQArbzzaVnw4XwZFSG88ZlpFH1aylp0b5X2G63fGB3qB0aUK
+  name: BitTime Deposit
+  type: wallet
+
+- address: UQDQ6wuXpMMUy4f-kNkDDyW05V5Exx7d40OaopVd11uzkMRt
+  name: Bitunix
+  type: wallet
+
+- address: UQBlTGY6Hntwad_DHZZ18TitfNyz73Xq0z797sZc0fbarTwl
+  name: Bitvavo 1
+  type: wallet
+
+- address: UQA3cnyXnGlWgdk3U-tMHoorVYhKAB_XkuzyP-EE4DyDaJdm
+  name: Bitvavo 2
+  type: wallet
+
+- address: UQBNegLeN_JSSFQ-Akj4Mfc5HrGvjmkwlPWMNBstm_5ZyM93
+  name: Blockchain.com 1
+  type: wallet
+
+- address: UQAwDEu5jwJasnfvZuh1cpXKumN-PS-kLmstkPEeAwNF7H0k
+  name: Blockchain.com 2
+  type: wallet
+
+- address: UQC7wgS5gyUCO0BbI0eA6MPwmtC9CQo8sz5SXagBlQNBeeo7
+  name: Blockchain.com 3
+  type: wallet
+
+- address: UQBYCWHcN7skYmQoxv6yGBGSlYb4Gs-rgVPWL44wvvZgc6oz
+  name: Blockchain.com Deposit 1
+  type: wallet
+
+- address: UQDwKKffy1W6QbGbLrlBQy90163Ab8j7cfNoIHZI2XiJ8T4p
+  name: Blockchain.com Deposit 2
+  type: wallet
+
+- address: UQABlbgTwNXZds4fnfdDnQ9GG-vUrebORaA4hbRmleZP5M3e
+  name: BloFin 1
+  type: wallet
+
+- address: UQACQwlVmqFj4vNW4qLRL1CAaVf4E29K09RIBb_MrFslD-c4
+  name: BloFin 2
+  type: wallet
+
+- address: UQA3J1W7t3Ksnu0SYoiAXXjpqRU5rFnyeTEGN20Gd2m2-ssV
+  name: BloFin Gas Funder
+  type: wallet
+
+- address: UQD4orPSdfl-R4s4MVBt-XtCz7yrgRyDsBk7tJaYGH1AZulT
+  name: BtcTurk 1
+  type: wallet
+
+- address: UQCn1cCgWdEBZ4k9ZYEHdq8ltVxxAuI9Xvqpv9yPDFCV01Ri
+  name: BtcTurk 2
+  type: wallet
+
+- address: UQCpxO-coqH4IG4PkQKgblYOBHhS7IWliGds26tbviEcrYz1
+  name: BTSE 1
+  type: wallet
+
+- address: UQBZ7r9I9Psbe6Mtdgi2ZfNfOFtv4y1W0xr9z048UlOAq0n3
+  name: BTSE 2
+  type: wallet
+
+- address: UQDnVEOKkffV--w0DrOeQqnS8gZqaVrW_CkjQzJ4oZExYZp2
+  name: Bullish 1
+  type: wallet
+
+- address: UQB_J7WJqd4DAf8yPutotZru_6hs6A87NH7087N3YQXNqeAL
+  name: Bullish 2
+  type: wallet
+
+- address: UQCOd2VcCOVJ-zePpkA0qbceyD6XuJfHvBngGr-9UJQDcSbH
+  name: Bullish 3
+  type: wallet
+
+- address: UQAlLWBYTMIu_JR6s5KpCwqDq5kd0AR23Paa7jOz-Q_vJYMu
+  name: Coinbase 1
+  type: wallet
+
+- address: UQALVTd3Q_Blx_JZyTIw5dlcmDBidCVnYYv69t75xljJUfeh
+  name: Coinbase 2
+  type: wallet
+
+- address: UQCUNTOcHP7bA_pZdfdZpd6g2yiKZ-9Cs5-sXVMSoJkQqpbk
+  name: Coinbase 3
+  type: wallet
+
+- address: UQD6lewgAqcl6zo92Q8x2PS7fqvjekhLDXdjjdzUdlodfyR8
+  name: CoinDCX
+  type: wallet
+
+- address: UQAU3ksCZHlBd5EIt7mb6FWWJgzN6BM1EAAFXXRN2KugTJYl
+  name: CoinEx 2
+  type: wallet
+
+- address: UQADtLHVdN-K9PdPJMWQ1whbk8A2MbtqIbVOBzCy6agP9GfR
+  name: CoinEx 3
+  type: wallet
+
+- address: UQA2A7JWhG12C47ibwmQ1oBWrHbKoT1kev7AXnANbXLrK5gN
+  name: CoinEx 4
+  type: wallet
+
+- address: UQAbOdQLa6Ce1fEym7wM6wb3QGUW94kUqWyN93OBFboX-Ixc
+  name: CoinEx 5
+  type: wallet
+
+- address: UQCCO7sQpwFn8EDnGemVluyTA2znv6PFwEvi4NdYNHSbi5u3
+  name: CoinEx Deposit
+  type: wallet
+
+- address: UQAc7DZEy3a6iyqeimQpEQtoj5Hz96UwHk5WBNmGOFeh-vF1
+  name: CoinEx Treasury 1
+  type: wallet
+
+- address: UQCRzplhFEoCV7c9jKV4JhiQ4UR-vuz4Etz8VWlz10-jHb0E
+  name: CoinEx Treasury 2
+  type: wallet
+
+- address: UQBFWUFtKJHpqshkgykm0JPKecmUeFeVbwW1N4it_Co_HKba
+  name: Coinone Withdrawal 2
+  type: wallet
+
+- address: UQBsU82HzA0zSG20LBx_wD366y97gVr8NoqxruVn7do_cicK
+  name: CoinSpot
+  type: wallet
+
+- address: UQB8KbFmiGKyRmE8c8hiVbC8V3OLdGXNkQKCo_I3Jfp_83dc
+  name: CoinW 1
+  type: wallet
+
+- address: UQDA8r7_1cpmnqmiG_WQyckAwCD7vxBNxlfiNLt14_OBOt-H
+  name: CoinW 2
+  type: wallet
+
+- address: UQDtMsLB-FGMpGIJcDdD_uA6C40QPH6CMmRsdkYu7WDfGkp5
+  name: CoinW Gas Funder
+  type: wallet
+
+- address: UQDo4GRObMyN7FmWv8NJzwVA5HYAfyLu4kOtukAD7n7ThnON
+  name: Crypto Bot 3
+  type: wallet
+
+- address: UQBWkbsW1BXzwRoLKGRBXGBesPEqF0Vsqbvt_OUQCKryuYfU
+  name: Crypto Bot Gas Funder 1
+  type: wallet
+
+- address: UQB4MPtrkjReFqGDTCUrYsqrWWGT8NOpjFMBPTCZ14T6OfFk
+  name: Crypto Bot Gas Funder 2
+  type: wallet
+
+- address: UQA5RV_bp9SykVaJFeUbQ53Nwe0LIWAvKdea1l-kumWzj9nJ
+  name: Crypto.com 2
+  type: wallet
+
+- address: UQAAgSvOzjuIFf-wrQ2RFOGMpqXAH1gZFcMqER-8ib-M2vVt
+  name: Crypto.com 3
+  type: wallet
+
+- address: UQD0BRQt-QdIEbsjuRsMqzDlBkUAEfQixShDECoKEOXRc4eR
+  name: Crypto.com 4
+  type: wallet
+
+- address: UQDj7ne9t67Ly5wqUNaI3t0YTXj4g3yp-8DL1PfDFRCD5B76
+  name: Crypto.com 5
+  type: wallet
+
+- address: UQAhNddMFE2xHgU5ZsINftgOM-bNnbv3cOwiJR13UmYCNzXa
+  name: Crypto.com 6
+  type: wallet
+
+- address: UQCpqa7XeSCfdNWRaVkM5aISM63BmNp-Q36sB7y-M7WEGPqB
+  name: Crypto.com 7
+  type: wallet
+
+- address: UQAj7vKLbaWjaNbAuAKP1e1HwmdYZ2vJ2xtWU8qq3JafkaGA
+  name: Cwallet Deposit
+  type: wallet
+
+- address: UQDBqRLTLDTU7e2rbdwQJ3w76PWu2Kyt0SjiTB4g-DaCVynJ
+  name: Cwallet Withdrawal
+  type: wallet
+
+- address: UQCZXtklWFdWW2Y4whpsjD-PfaINR0cP99_jFSLd17JXpkUo
+  name: DigiFinex 1
+  type: wallet
+
+- address: UQCmlvYFyICmSbYhv6mKs5nIylIvlz85U4DQUEmuXm5HVRns
+  name: DigiFinex 2
+  type: wallet
+
+- address: UQBN4IXRjQcVU0iACg2kHEf7NatVnHOpE6sV4MNJyqMjqRGQ
+  name: DigiFinex 3
+  type: wallet
+
+- address: UQDzgR5uNr0ewUS2ZOk0DWZKkVmDi-w2NK3L5OU4kvj50X4l
+  name: EXMO 2
+  type: wallet
+
+- address: UQAmzx39oI0aS_EdMUd2XIsUqGdx3-RVoux4OO_YP2Tup5Yw
+  name: EXMO 3
+  type: wallet
+
+- address: UQDy5NJylf6aBnPGNTlCAvq_aT0eS2elBIKR6ixxCBqpZp9g
+  name: EXMO 4
+  type: wallet
+
+- address: UQAAdyo7XAGGaNbg7BbHq3XhPXhuFJuX64KStIgOyiFWZiuP
+  name: EXMO 5
+  type: wallet
+
+- address: UQDdUoUFrxXG5SBr3Y9smjtUH4DKmK6KUGarP_jeH_XmeM3K
+  name: Farhad Exchange
+  type: wallet
+
+- address: UQBlnb9GCDGnJ5XEqamHL7Sj5_0wJ4MGja5T6PKlwVAISlcT
+  name: Flipster Deposit
+  type: wallet
+
+- address: UQDQpuuVQI6Vzpewyll_xSP_SAlSNjXo9RngD9y99C8MVMcn
+  name: Flipster Withdrawal
+  type: wallet
+
+- address: UQDKbo8qPfyHW4Zz2Gd_OBjEuMAtGqSBqGoMYb0J-CafHcOL
+  name: Foxbit
+  type: wallet
+
+- address: UQAbhMWosoxeoXTJi9Tlw09MEjPVvdJe9j0nC6K6ro0d1t87
+  name: Gate.io 2
+  type: wallet
+
+- address: UQCx0_0l9AxIouVBxThCRAwO7Yrz6rpQGI-1CS7h-lwjqRTW
+  name: Gemini
+  type: wallet
+
+- address: UQBTsYZHhMeZP60M8BFQ0sqkoU4I3KipLDMNIU05ghQuTGur
+  name: HashKey 1
+  type: wallet
+
+- address: UQDxsCGvjT-wPp-R-OePbXl4UwsVZs-02PItnmzaAuUxXAi2
+  name: HashKey 2
+  type: wallet
+
+- address: UQBmo9W_9TZNlVzzH6f_L8CIC4N5GrYs3o8sjUsLXRzLHEU2
+  name: HashKey 3
+  type: wallet
+
+- address: UQANcg_rsSPpuOPt9xPMuidQaiPvy57ViuNJbkTJuyZzQn_D
+  name: HashKey Gas Funder
+  type: wallet
+
+- address: UQBTPqSpW3-ktsq_MR2ieAxBy1mud62r4nNrboeQs7NN5vkX
+  name: HitBTC
+  type: wallet
+
+- address: UQALsnT-BEAc-4QcrqeG5SGoQc31Uw5TiklfB3zqm-Adnlbq
+  name: HitBTC Gas Funder 1
+  type: wallet
+
+- address: UQCXGOn2PGpB1dgm9X6IvWy8MJT8fVGzOL_eRwwZVW4rZvk0
+  name: HitBTC Gas Funder 2
+  type: wallet
+
+- address: UQBf6sUcCkUrRCMzmpOW22P3BOD4XgL_solOp3M4n6Vb86CZ
+  name: HTX 1
+  type: wallet
+
+- address: UQC2bRkktc-ZATV_VK8B1dmN3KXZRKiblMiyvFW_aUzNT1GX
+  name: HTX 2
+  type: wallet
+
+- address: UQC1DGum26DLyYKk7PCz0oi8H0_sWkDq6gXIvGV3GNJceB3e
+  name: HTX Deposit 2
+  type: wallet
+
+- address: UQBRYjGMy_f7wQSy5l8W9mMBtjRtAvT4VBJ3pS51jwDkn5eK
+  name: Indodax
+  type: wallet
+
+- address: UQDy2yFU0GG3BHai_ddr6zloe8BKo8gW-2hkY9InadA-A4Go
+  name: Indodax Withdrawal 1
+  type: wallet
+
+- address: UQDdHEu8b88Z-xqZS3rLqWfJw8-R4Ha_n7M8zaFKVEhgjy2i
+  name: Indodax Withdrawal 2
+  type: wallet
+
+- address: UQAJv8wn9AUrWThoS7oohEB3_Z2R4qU5_aJvb-CXSYWtA_WF
+  name: Indodax Withdrawal 3
+  type: wallet
+
+- address: UQCOatvYuTKPmGLuxuaQAkUpOrhRNfurMC0pkfc3iMqpppiB
+  name: KAST Gas Funder
+  type: wallet
+
+- address: UQDjKqa8iTGg8kooks9PPjqgc7AaaDzbjNDH1XTfNFgG-jou
+  name: Korbit 1
+  type: wallet
+
+- address: UQB1pP8oUrYyISZP9xI8aLqzs_rzSUn57lu30HspknZj297P
+  name: Korbit 2
+  type: wallet
+
+- address: UQBdnCIFZhzSZVL-F96KEsruzUWfBlPHYCh_WBig95WoSr6B
+  name: Kraken 1
+  type: wallet
+
+- address: UQB0UTB186aI5ja2rb4CQm5zla_1oXNR10T0vjDcB08Pm_xo
+  name: Kraken 2
+  type: wallet
+
+- address: UQDIsFlvCQskFf5V7y4HhfHFdpkr_eQ2rqx1787Dqx8PrG9-
+  name: Kraken 3
+  type: wallet
+
+- address: UQAxg9T-usK3Vn9cqADvoEisUnqS6T3SvwSCNLRJgPp_T2-z
+  name: Kraken 4
+  type: wallet
+
+- address: UQBQdl9SYUJPRwmAbtsYsS2mkgVTCt_V-YHqT-FV60ODr8m7
+  name: KuCoin 6
+  type: wallet
+
+- address: UQC9N5BK-44oeyiwhC0q4apnRrTswnXDhTETbhhgLALvXR_r
+  name: KuCoin 7
+  type: wallet
+
+- address: UQAIboOe0Q8hOTSLd2dosjcp0sRPKUyev24zKL5j4t2zdRW-
+  name: KuCoin 8
+  type: wallet
+
+- address: UQBzACE3K2aEM-t07gWqwWm1QGPD2MPSeo1ZQsKn6yzhW7H0
+  name: KuCoin 9
+  type: wallet
+
+- address: UQBvU8pjfThN23s-OOEZXXre2PeNBsvJbnlZ3RaczBZRNXFl
+  name: KuCoin 10
+  type: wallet
+
+- address: UQD6_ynJFOsM1qwy1j_oeqD-ISboE-Lk4rr49dZ4CfvwFtbs
+  name: KuCoin 11
+  type: wallet
+
+- address: UQBPyemREQAlSxBJdWArlJCXtjzcOPBnKiwWz8sw9_8L_wzb
+  name: KuCoin 12
+  type: wallet
+
+- address: UQDNH6P8W4f68LRScjwuqhee5SgP9btMzoESFu8ewzRuDQ1o
+  name: KuCoin 13
+  type: wallet
+
+- address: UQCFFCKVa1zFxPK7G6wvT85RkExkRSj-O_mBm9uaRpVxZaLB
+  name: KuCoin 14
+  type: wallet
+
+- address: UQDts21W-HlG_4De-hV_4UH3R8g4Mh4ElGuNmIY_du-7uezb
+  name: KuCoin 15
+  type: wallet
+
+- address: UQATx1sxm1gf9RLtsoZcnTrCDRmcMeWU3WQ2vulZDNBLFT6h
+  name: KuCoin 16
+  type: wallet
+
+- address: UQBbQJe23kk5H77ruxpwPNbnZRArUiWTNt8Qorqti_ICFYbn
+  name: KuCoin 17
+  type: wallet
+
+- address: UQCEftTyGnG8LRFQhc7PBO2OcUdy5vq-wri1rGXHYw1QyMsr
+  name: KuCoin 18
+  type: wallet
+
+- address: UQBaCSQDeUxGXuduHq1NvRIqm06gOBRqf48bILS2rXJF11dU
+  name: KuCoin Gas Funder 1
+  type: wallet
+
+- address: UQBOLVVJ2BSk1u7WQSI8vgzQOY2jUqu15NEaUR0QygvUvSzF
+  name: KuCoin Gas Funder 2
+  type: wallet
+
+- address: EQA7hl8xdtMpwYKAuzZHei7OSnJpVaznO7JwFLVYjY4At9Ol
+  name: KuCoin Multisig 1
+
+- address: EQDyoucGvxKV-mOI4wqZxDHOKUrvACcnlG0BOoXfwVVDF57R
+  name: KuCoin Multisig 2
+
+- address: UQAE5MEdyYROXeuc7biIIo8mvXZrw0VCB4TflUx0Jxs2_Puu
+  name: KuCoin Treasury
+  type: wallet
+
+- address: UQAOFVD6NvK-2_Oe9RZO1Q-g7r1UdHO7l3rerFqG9uJwG6VY
+  name: KuCoin Withdrawal 1
+  type: wallet
+
+- address: UQCIjq_nM67Yg2NOzUO6_M-U4VyY4kOUVl0Bt3MiPEEged5X
+  name: KuCoin Withdrawal 2
+  type: wallet
+
+- address: UQBysKw2y2jUpOAaUNEmxM9BqUg4iScsiOGgdTZvodwaP7Uv
+  name: KuCoin Withdrawal 3
+  type: wallet
+
+- address: UQC8K85OC_wxIpFTlW98Z2_z-zV86cB-GcKMnGaSMSsfohat
+  name: KuCoin Withdrawal 4
+  type: wallet
+
+- address: UQAFbW09or7s-CYKsLrKcvAC9LoDfqom_f5jEIHilQ8gvFPl
+  name: KuCoin Withdrawal 5
+  type: wallet
+
+- address: UQBL9dDz3zQv6eD5Aucrm0qioOjF2zX9SAQtg_z5sKhiWBbg
+  name: KuCoin Withdrawal 6
+  type: wallet
+
+- address: UQAt4evTuE0lMe4a7KJIQK7aCAdblI2KsRNT91PCasZYuSi3
+  name: KuCoin Withdrawal 7
+  type: wallet
+
+- address: UQDAIQ3xFDPwehugeW_Yo0YPrTNl9cJdccPSbc7x5sC20-TB
+  name: LATOKEN
+  type: wallet
+
+- address: UQC1WmFPyRJ8O79u1HvNVdNdjNbOwQwLNDyFSaG49Ahp1xXa
+  name: Laveshka
+  type: wallet
+
+- address: UQChSx9FI4Wyu5hK0sREHh0jyuBx_fwJbfulPrujtv8dEIro
+  name: LBank
+  type: wallet
+
+- address: UQAA_6-p-z1Pg3gkQ20ZlTx5K-ZjKvc6m4LE3GnKBxlQh7-g
+  name: Matrixport
+  type: wallet
+
+- address: UQC7MPAYs9V24d5GX902fvaCZsSeE84oz4PEirSC8jAG7A_k
+  name: Mercuryo 1
+  type: wallet
+
+- address: UQBg4cLIU919BoHpdMuhOrvwUEGqWi0VBO0m8TBAXKyaXa4y
+  name: Mercuryo 2
+  type: wallet
+
+- address: UQALOgbZGSUTfavrvyIBAxzk2px7j6r-yPg5KkHZ8wtWcMsz
+  name: Mercuryo 3
+  type: wallet
+
+- address: UQBMw1P7v7keTWHi3eNcdHv_EqglTS53-IsjdFB4paW34aeI
+  name: Mercuryo 4
+  type: wallet
+
+- address: UQACuFjhwizOGjrZ7VDpSVBwMh8wjcSwiSTx3b3YHiI334QI
+  name: MEXC 4
+  type: wallet
+
+- address: UQBESnpbQ6YDcEHnlHGlixkk5XxqOv8EfZDTBnf3lFh1Hf0c
+  name: MEXC 5
+  type: wallet
+
+- address: UQAJSfaj8sBiaQ7GuwFfH8moKx7r8D87wqyLEhWofnffx9wv
+  name: MEXC 6
+  type: wallet
+
+- address: UQC1SDVWHaqS3zx_91MPsD_LA4SOzwQJk-a4qenz4nT8jbQy
+  name: MEXC Gas Funder
+  type: wallet
+
+- address: UQDkfDZ0ulvkkpweCM8oYeHJM3A6cd4G3PYIhGZkfGiQbSUO
+  name: MoonPay 1
+  type: wallet
+
+- address: UQDktSZH91muH5Va613-Om7tezByydEtKoQ--jiAqs5T-oUN
+  name: MoonPay 2
+  type: wallet
+
+- address: UQDpkU6Vn3W7GcG1E5m8W8YXIX8hyq1qGk60epdwiHylT_zX
+  name: MoonPay 3
+  type: wallet
+
+- address: UQDhpXcG_BSnOYKOyDH_kEhzt2_sM4sAKnbBLI9eIYdhZ7EA
+  name: MoonPay 4
+  type: wallet
+
+- address: UQDK7Ya4HukTcPbIFLVg6buW8_7jXJQHNegLO3bIk_ebEA71
+  name: MoonPay 5
+  type: wallet
+
+- address: UQCxi3jtUgm03sRCnG1UfOndxqJN0HkVYGRBZ-TF1amkIX8i
+  name: MoonPay 6
+  type: wallet
+
+- address: UQBE5Hp2O5DEZ2ExdyO2RUZW6QgwGs0EvTlEd7z-kyfCEtdQ
+  name: MoonPay 7
+  type: wallet
+
+- address: UQCLPXYbLchIPLl3fZ7OCm2OD5pbrDLm9uXnbpreKTF_bR5D
+  name: MoonPay 8
+  type: wallet
+
+- address: UQCSZohXmUiTRvszscZtVTzUZydp8hRqSoPU1M1J6-M09ZZc
+  name: MoonPay 9
+  type: wallet
+
+- address: UQBIF0wx4NxDoHx2MHmflQmPnuniWjDIYcmMGIkOkquCcUvH
+  name: Nexo 1
+  type: wallet
+
+- address: UQAvgOk7WpkK42KTm70fFuU6My5uWpV99GOdvg_lJF1_z0VI
+  name: Nexo 2
+  type: wallet
+
+- address: UQBFMtW837BdMnXL8lW8kcNjXNSNY7cZRBWBxVQqR1D99XCV
+  name: Nobitex 1
+  type: wallet
+
+- address: UQCjLVLO2Aoj_k_pC6lFk-9obeA_n72qBp5kKCapUjS5guWp
+  name: Nobitex 2
+  type: wallet
+
+- address: UQDK2JiyAKCTTuQWwgObvz9dfxoyMXKHWzwZ03im9UD3sXEb
+  name: Nobitex 3
+  type: wallet
+
+- address: UQBdWoMOSCFHkfSrU1KQDGJNO_88Xv1jAZaxgBWOt4mZDwmZ
+  name: Nobitex 4
+  type: wallet
+
+- address: UQALSxlN7dGi5xVUl4noPYm_gnbZ0egkeYq7Vr3a6oloxY-W
+  name: Nobitex 5
+  type: wallet
+
+- address: UQDckH7C2IB_CyCnM6HfaL56VkLcU8GhCu3_noRiIFwSGwFA
+  name: Nobitex 6
+  type: wallet
+
+- address: UQBsEuLZZ4VirC5kjh2y-j63ZNJa2gMmJn8WkXmWeMYXEPRY
+  name: Nobitex 7
+  type: wallet
+
+- address: UQDDsF6s6MEzTHpeN3oMFrTgK-ydjkb4EGXo4JFoVPaoBFto
+  name: Nobitex 8
+  type: wallet
+
+- address: UQAGqSfkV-SQ-TIkcVRhohZF5n0-KjMP17nxNVKMBPV-lOkS
+  name: Nobitex 9
+  type: wallet
+
+- address: UQA1N2ByoCN5EZpUDBl7ENlDiB4lKHh1G-kZLH8DgRp8wuJE
+  name: Nobitex 10
+  type: wallet
+
+- address: UQBuM5CYQR9jfTqQ2GrJuu3z0wR1YHgQl41Ng5GuPWX5XvVu
+  name: Nobitex 11
+  type: wallet
+
+- address: UQD878nXRABdaW-PuiBXhy0J8avs_TX1leQVSpz6GzM_EvP3
+  name: Nobitex 12
+  type: wallet
+
+- address: UQD6I8TsONciAWiRHNiYSfZMzhBTRrbK4jW1Emc3UqjWhWuB
+  name: Nobitex 13
+  type: wallet
+
+- address: UQDeokJviFMgvQocUk_b7Q-dt3UC7kOWtaEaqDnOBpeJt4qE
+  name: Nobitex Withdrawal 1
+  type: wallet
+
+- address: UQBhsmwzM0X9_1Aj3dCWUXWYNIjj0JAPoB3e2iXiVrOTKq3v
+  name: Nobitex Withdrawal 2
+  type: wallet
+
+- address: UQCHluSUi3REnn24byK06kV4deO2JswMQ7g5dsI-yuoBsnRD
+  name: OKJ
+  type: wallet
+
+- address: UQBboPfguejbnJ6l0WR2xkpm_fj9OgV0OsXEkqSgdMN3DBn6
+  name: OMPFinex
+  type: wallet
+
+- address: UQBZsGXF1mJhpTF2YOlu7kdqpqEbdJvcvowNHz2_JCANHCo7
+  name: OMPFinex Deposit
+  type: wallet
+
+- address: UQBmMf7ztTfITUJhnT6E3rA_qYNnvXqFG8zZ6z270PZQ-XAD
+  name: OSL
+  type: wallet
+
+- address: UQDz9O0JE6tVXQI3RQWPGmxVpJ1Idlk8ub2rH3gKmbGFvHZD
+  name: Paribu 1
+  type: wallet
+
+- address: UQAGfNj8gg1TZjGoVpYuGx6pEhjD9JLFouvcZwgeyoI0DTgn
+  name: Paribu 2
+  type: wallet
+
+- address: UQCrbutAkBGsGo5IC9HqJEW-tUVA-T_c1UFvGeG7NB9lLKE8
+  name: Phemex 1
+  type: wallet
+
+- address: UQD4z9HR6C0sSLI001VLFIGqGMzEmRbNE5b_Gr_PuPXi7tzY
+  name: Phemex 2
+  type: wallet
+
+- address: UQDsGOUZdjdyCWxZ8BvBMnBYZ0AM7ViXttZKdCvGqq3k7hdE
+  name: Pionex 1
+  type: wallet
+
+- address: UQAvDOWYbg0hm5VSaPHGj2IyQxD7WG0rABVgJo2BX18s_vXD
+  name: Pionex 2
+  type: wallet
+
+- address: UQCJlJNmk08iiN_jg3AO7QSOqVCnX-bwMFzDds3Zf-W8h07_
+  name: Pionex 3
+  type: wallet
+
+- address: UQAHPUUjBEAq9ZtRc3Ot1LUoEvu3cRd22BB-7RhpLrXVHHOw
+  name: Poloniex
+  type: wallet
+
+- address: UQD2KrUS3Hgyk8MOxwmXCr3vX1shjdD4l2ec03Ip9zTajxV8
+  name: ProBit 1
+  type: wallet
+
+- address: UQBVF6iqazVf1nAeCfJCLTxSHckUfuLwkxomwbYTL4xTc13i
+  name: ProBit 2
+  type: wallet
+
+- address: UQC1jHNIHyWigPlwWrNCS-hQYU2CMlYmPs-gSfqfuRdyDXhJ
+  name: Qmall
+  type: wallet
+
+- address: UQB21rYmypLuXxU9j2GiaM0G6Ckb7SdelV4ML5EphAs77RPR
+  name: Rapira Exchange Gas Funder
+  type: wallet
+
+- address: UQCGkOk-Ewt6HvkVXtoXufBs6TAlBncVTjmGxU5tg-tjvWyn
+  name: RedotPay 1
+  type: wallet
+
+- address: UQCsqtlsq64UQZb-GTSHvvYhhH35DpTJqfZAZH92TYqgmBAG
+  name: RedotPay 2
+  type: wallet
+
+- address: UQDQBJCO7FhKx83TqasFO1TIy8JhyOAQBy8GQb_qARphvL6Y
+  name: RedotPay Gas Funder
+  type: wallet
+
+- address: UQAkUGfIyHHIiyoZ7n3g72yeZAIFh6mhKN353PCCuw3wJfLf
+  name: Revolut 1
+  type: wallet
+
+- address: UQBTLIEdTkjEWFY6RXNcY1HkkEOKCno-1qZ74nAppVKi7DaF
+  name: Revolut 2
+  type: wallet
+
+- address: UQBg3vN_sOb0GxinPCSW2WslRCNEhkyg7ZcYmm834kOcVtRk
+  name: Richamster
+  type: wallet
+
+- address: UQDvmPhs-16OLoRpfi1t3l_b32LtCjzwFew93OkpiRFZ7cuG
+  name: Robinhood 1
+  type: wallet
+
+- address: UQBuQi9g7NRcycuSY48htfH0ae3t1wacbBhj0ewBOkwUPFkT
+  name: Robinhood 2
+  type: wallet
+
+- address: UQC7Srf6OVdLKVTEaNQ85HrbtTdMcsSj0GcDWwMkHxj7dxgj
+  name: Robinhood 3
+  type: wallet
+
+- address: UQC9hn1k6nmUZc3gXcOW-obSqlm2YZUfKCVwVGF7LYpl7LEf
+  name: Robinhood 4
+  type: wallet
+
+- address: UQAscR8-n759ngxVUOmPDOzue7CfBt_xIr-bi7kex_yd5CQr
+  name: SportsBet.io
+  type: wallet
+
+- address: UQAvfvh141q7M2ZmPE6YCmTFQW6pdoUXVTGrM2YBpt4iqOBF
+  name: SwissBorg
+  type: wallet
+
+- address: UQAeuGnYTvbX-IaCvMIsZYgV6TN1ECAAhTUZJ7F0YTjjdBYx
+  name: TEC Pay
+  type: wallet
+
+- address: UQBg_wso4rODm-8lCoG-ny54piZbmA7F0k305Eu_8sP7JVlH
+  name: Tidex
+  type: wallet
+
+- address: UQB-D5gKB83ynJCf24yhg_lcWq7X7tjNQ6jXz0uXtkkPShZ6
+  name: Toobit 1
+  type: wallet
+
+- address: UQBP0E75w3ZJyqGYsN_WzRn2gfIgr8pCGsbkG7t7thmmO2h1
+  name: Toobit 2
+  type: wallet
+
+- address: UQAXq6Ed8KbDQyFxNSOwfpJIfCyIFsfmyMemzq_lCSEprdOK
+  name: Toobit 3
+  type: wallet
+
+- address: UQDorBuvfsI8PMnKt-3n5dBaEvAVz4n6n40e__TDN2Vz0CLS
+  name: Toobit Gas Funder
+  type: wallet
+
+- address: UQAaBt63Ciw74awysnWRiJEqzcA0d_Jt_TdS_tICAbOvUHmX
+  name: Toobit Withdrawal
+  type: wallet
+
+- address: UQC8FcFgnb1sGYMMII1CSrfWdCGszRmjy5EXBsXbXRqWgNJn
+  name: Upbit 1
+  type: wallet
+
+- address: UQBBoXe2KlYpqQClexWFMjuG8PdPxFtGQ97oa5XOpj9EBS2E
+  name: Upbit 2
+  type: wallet
+
+- address: UQC7P6bFPO5Rp4DDTnCDEj3OrahVNioginYobtZdnCuiqOHg
+  name: Upbit 3
+  type: wallet
+
+- address: UQC_L_b9hqGq9ovMxN7G4ioqIg9bwT2ZExVzubg1tMEZKK_R
+  name: Upbit 4
+  type: wallet
+
+- address: UQCMP4p_19iMoeG18SQYeEGkYex6o72DPPkkcGOT21cR8W8J
+  name: Uphold
+  type: wallet
+
+- address: UQAfWAbHPQO7yW637r8WBn8fLo4nDPoW1XABqp6vdFbwCFsx
+  name: Walt 13
+  type: wallet
+
+- address: UQBYLl3J6XKqTGCUR1i7pmWdPVyGokGROY4PuMAjr1UzdPij
+  name: Walt 14
+  type: wallet
+
+- address: UQBkKkBXXPyAtM9EFvirAVVXiNidK87hOi4E7v5CcVy83M_7
+  name: Walt 15
+  type: wallet
+
+- address: UQD32aV84dYxSaegia7munkNjpj0GjgWtnLgOTjA4iLu1Vc1
+  name: Walt 16
+  type: wallet
+
+- address: UQB2GT_5ja_4Q31LyarnwbKabk07xWIKQolan3747qtPVMrY
+  name: Walt 17
+  type: wallet
+
+- address: UQDZB5uJW1UOT_FlbKQ6YBP-NjMLsq6lJgNZn45XjYl8pztZ
+  name: Walt 18
+  type: wallet
+
+- address: UQClmLnBb9cpJmMl5BXDA1aXBbHKnBbMTw9XXi1XX7n-fom6
+  name: Walt 19
+  type: wallet
+
+- address: UQAa0H9qM7I0-i_I177rrNgS36JeG7N1kt2gzxMi1hEnhlJF
+  name: Walt 20
+  type: wallet
+
+- address: UQD0KKBwkytx2eZCylIhmujl-dG0RYMG5iVgSG176z0IVrvr
+  name: Walt 21
+  type: wallet
+
+- address: UQCrPylTRywN-LKlU1uMfmB2jx8HvL4cK3ZoPaG2ksNJXtl8
+  name: Walt 22
+  type: wallet
+
+- address: UQAejaDKKv3mwBjSvoDmUMfThcf8whZR2WIoqH3RwpGi8022
+  name: Walt 23
+  type: wallet
+
+- address: UQA698G1oGVo_-dDnYQUklMaMx68u00Hkcz5Zsaf0MpHbSXB
+  name: Walt 24
+  type: wallet
+
+- address: UQBZwZvW_hJcFOdPdh3ak0du1iC8n4LAFB-O7tlUozxmrqxW
+  name: Walt 25
+  type: wallet
+
+- address: UQCkoRp4OE-SFUoMEnYfL3vF43T3AzNfW8jyTC4yzk8cJv7X
+  name: Walt 26
+  type: wallet
+
+- address: UQAkcigwkjX7Hgshhe205vVMvHgWXz-muo34UgMo2xuptKWj
+  name: Walt 27
+  type: wallet
+
+- address: UQDzrr3vi8mpHY_HHlouRiA4a9AsdyGD-5v9kd9QRvNUqcd-
+  name: Walt 28
+  type: wallet
+
+- address: UQDObzxSKyOLeQlOGmZyBHAOGib2AKwwtRHAYc-L1Ml51FVC
+  name: Walt 29
+  type: wallet
+
+- address: UQA67KdW7d4AT63_lPZIb1tda7DTKKzy88yIvodDaGDYLzOP
+  name: Walt 30
+  type: wallet
+
+- address: UQCNYiLvXlK0gz57n4Lcqimw6G6WLdaypN19ud1pP0Lj7VJN
+  name: Walt 31
+  type: wallet
+
+- address: UQBopNuIckcBq4AVfDuyF0PJljtiM1ehGUtjLOpznJB00Skf
+  name: Walt 32
+  type: wallet
+
+- address: UQCWULrv4afVSJNRbaVO6LcJoRisdnFaujnBQptKSXBH0TMO
+  name: Walt Cold Storage
+  type: wallet
+
+- address: UQC0A6qMmvWwpuDllUqRYYZ1gpwzES_sVd606WgjBu8ggGQ7
+  name: Walt Gas Funder
+  type: wallet
+
+- address: EQCj22Hf6cbLcmWuvU3EhDEvRW6tFEH7ts_LFbbZzNyJ9YG_
+  name: Walt Multisig 1
+
+- address: EQBMunNB4UlTyogGUjHTLR3vYUKuJbHUxh0-b5nQHmd6RP57
+  name: Walt Multisig 2
+
+- address: EQDucGxDQdjRQ7LG6cmsteM5sSq0K6uGn0fKl3VrCGlJ74GY
+  name: Walt Multisig 3
+
+- address: EQBs6No0_I8KxJ2nW9hIagQkjRSaGCISnS6nsiCwIGm9zbkg
+  name: Walt Multisig 4
+
+- address: UQCnzJYQdI0bx0m5FkCtvWzPtX_zgAhKV_3kdf6jU6VEzssh
+  name: Walt Treasury
+  type: wallet
+
+- address: UQBIJUS18A2qD6CV0oFZN7hfL6MM9bCmRrO27k6VTBf-bvnv
+  name: Wealthsimple 1
+  type: wallet
+
+- address: UQBVUSrSJSTUjh_1vX_Yl0wZYoDHY4GjwCaK1SI24oAj_blA
+  name: Wealthsimple 2
+  type: wallet
+
+- address: UQB4XClemsAbLvlDjobh-VjUn7oEy9CITWPoG9WkTO2qR0Ij
+  name: WEEX 1
+  type: wallet
+
+- address: UQBgCKgDyeB6uZy86ff3f8Q8TuqdsbwK2CXudVFMlH1bdUP4
+  name: WEEX 2
+  type: wallet
+
+- address: UQCnYwCum_kGC9LtZ_cF3UqZlElCvYMZ_k1U3iToOQfonvYP
+  name: WEEX 3
+  type: wallet
+
+- address: UQCA5p_Asygh18dU82d0-wRbCJ8sM9EL-FGeyIDu8nkWtFe9
+  name: WEEX Gas Funder
+  type: wallet
+
+- address: UQAigd8MjqsJejMuIB0UPhErOlGe22dezkpjvpWt9kOrthx5
+  name: WhiteBIT
+  type: wallet
+
+- address: UQBNY7a1Gsy1O7TX0OhGBnM8YhpHQ6mAWIjq2glCTuJ1SgGA
+  name: WhiteBIT Deposit
+  type: wallet
+
+- address: UQB6RqrDzISb2tKVM8PhESQ_uc49G1mTFzUu_q_dsLqPmPyh
+  name: WOO X 1
+  type: wallet
+
+- address: UQBRgmhYCjfoMzN5LjSOmMJpbOaZYBg-npJ4GtmxrlMG6E2L
+  name: WOO X 2
+  type: wallet
+
+- address: UQB1cmpxb3R-YLA3HLDV01Rx6OHpMQA_7MOglhqL2CwJx6q2
+  name: xRocket 2
+  type: wallet
+
+- address: UQB6hQQPeTxcvIATnLSK5rpGgR_rkpvzJkJ5VvkfojCLuqjV
+  name: xRocket 3
+  type: wallet
+
+- address: UQBFYU_uOZxD13u1l1WHkYMbwO4xdUy7K1sfv1o0iO2ZQG8O
+  name: xRocket Cold Storage
+  type: wallet
+
+- address: UQBHn3t2cYfdnDmQ21rTdhiaVs1hQKGl8PSJzVuS_GCisS10
+  name: xRocket Gas Funder 1
+  type: wallet
+
+- address: UQCH_nhq5lBTGcQqSPxouoH8zRdSCA2bV4PfjPjQUTKPmlma
+  name: xRocket Gas Funder 2
+  type: wallet
+
+- address: UQAyLimAmXoLvgsY44DEhRjMG1wtWod6zZO7baOpIARtkfbJ
+  name: xRocket Gas Funder 3
+  type: wallet
+
+- address: UQClY1gzhY11xrYn2chQjDo8X6dNZohqUA4Y5-KibmsfH154
+  name: XT.com Deposit 1
+  type: wallet
+
+- address: UQDSBBmlrRW95LkW1ky4izVORPqOKs92faWpLpcXsTKB1yvc
+  name: XT.com Deposit 2
+  type: wallet
+
+- address: UQBGR6jV86zPtXzEKceesBFfVMhEfdwluRqYO7kTsW1RR8-d
+  name: XT.com Withdrawal
+  type: wallet
