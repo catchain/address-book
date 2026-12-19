@@ -875,3 +875,276 @@
 - address: Uf_VLM1r87BTTtYoKBmXwDBh7UwfQb_gb36ZC0Ee542q767V
   name: TON Strategy Validator 40
   type: wallet
+
+# Pools and validators from ton-studio/ton-labels and tonkeeper/ton-assets
+- address: Ef_ajx5qE0Js8iYKMRuzQquObl9GNrANOakvCcMwdWaSu0Xb
+  name: Alpha Pro
+  type: pool
+
+- address: Ef8wqS4UJfAKLNtvNUpOskq-_2kD94ShUWvgwfV48mfBaw0B
+  name: Amplifier
+  type: pool
+
+- address: Ef-OPifyoV5nimEj-g9u1_Z5WzkiySKDxiB2SydAf42amhXL
+  name: Aruai 1
+  type: pool
+
+- address: Ef8iYtiliIeS9JcCOXbpkBYXiYOlF64fPhmnCgwyAKkQHHZt
+  name: Aruai 2
+  type: pool
+
+- address: Ef8UV8c2po5g_13T2SnNGRYMEvx0tZGLCCRk3P-09nbvZDbV
+  name: BlackCastle
+  type: pool
+
+- address: EQBFbbSCrAnX2XWOjSq2qnAx_GRdx2wZIFqrlk9D0-1mxHDN
+  name: Chorus One Pool 1
+  type: pool
+
+- address: EQBNL2W5KZuw3Y3FbrLdDfIdXdrYXQFfcGfDO3kig0EK8zxz
+  name: Chorus One Pool 2
+  type: pool
+
+- address: UQApHCQDvXLS4zTtpUrXXGJvUWd87f6Hkp221fX-S2xAwrKE
+  name: Chorus One Deployer
+  type: wallet
+
+- address: UQAfq8BYyWzMYy96ZFdOfF25qo1nss4eaVmlU15tyAr9PC6t
+  name: Chorus One Root Deployer
+  type: wallet
+
+- address: Ef8DEasP8aOZ9Wd-E4TI-0Xt9TOJHRoxb0HRmV14vz-Faw4c
+  name: Cryptonic TON 1
+  type: pool
+
+- address: Ef9hqGNdqb0W9GndT8Jlpz_MAvLggV4U3oCbE4fItgn9GQ3t
+  name: Cryptonic TON 2
+  type: pool
+
+- address: Ef81FHdh5LtBrx9x20Iit7B_L-glFfnzOWN41bHDJLNA4y3C
+  name: DG Pool 1
+  type: pool
+
+- address: Ef_8zkZm4k4fjv3IaddodfBWBwMk-0TgLuWGQEfaEMm0xHLk
+  name: DG Pool 2
+  type: pool
+
+- address: Ef9IJWfn0qDrh4S8CBJsZUzAPrxQkH3C_JanVrQWjOZ5LndS
+  name: Fastnet Pool A 1
+  type: pool
+
+- address: Ef__38zm-M_kTn6OgIs5DKVQy2qnjJIF50xZ203regWrI-yh
+  name: Fastnet Pool A 2
+  type: pool
+
+- address: Ef8_6eSCSeJyCeLM7uCxYjeirtQ4Zo8OEp0W4HJYJY4IC0zK
+  name: Fastnet Pool B 1
+  type: pool
+
+- address: Ef_nHR5IUKCBf_qHlIjCsUWuo6bbrh174f_aJfN6zIAnBF9n
+  name: Fastnet Pool B 2
+  type: pool
+
+- address: Ef9Qhifu_o6WiS3JzJEailMuDtlDqmy55eCGDJ5cYSTGD4BW
+  name: Global Net AC Pool 1
+  type: pool
+
+- address: Ef-pcGkDL4qjf44vN8iD8-yrjs-wVWOi5LVQudbDKbukHQvb
+  name: Global Net AC Pool 2
+  type: pool
+
+- address: EQBDeq6wDuTBDkKUlXSfUBdbxz1z4v1nNX8vBOEgz2IA-IQS
+  name: Kiln Pool 1
+  type: pool
+
+- address: EQCGXN12Cezmurk-BdzagP7bR1bp7GT-JrGDm8juleoVGzbI
+  name: Kiln Pool 2
+  type: pool
+
+- address: Ef9QA9O2zBmzK4r4PR5774n7u3ZuRTyNAS37qGfcuK5_jJg1
+  name: KoreaTON Pool 1
+  type: pool
+
+- address: Ef-WCNS9bSpx6wN9cusNbyaBVpGatjmaUXWcdiVlxw7wz9ot
+  name: KoreaTON Pool 2
+  type: pool
+
+- address: Ef9xDVm0sQ0YkCGscPNaU1eTIR686IFSeLnQPy_C_0P84RrU
+  name: "Luca's Tonpool 1"
+  type: pool
+
+- address: Ef8Xw7V-bJjf95k6D3uyzrg5bemAehobVHCqRqjlRZjgAgxG
+  name: "Luca's Tonpool 2"
+  type: pool
+
+- address: Ef-r2YSWiGAQiKXDqypMly-gykFeFAcPqUXB1XbrV5D3kMav
+  name: MyPool 1
+  type: pool
+
+- address: Ef9Xa0Dplm4XgAAy_uv97xvrf5y9RzRzeBcC2L0SWCEMdKFH
+  name: MyPool 2
+  type: pool
+
+- address: Ef_pD_JqXjRuYNE4-xJy-T0Wwace7ErvAfSPq2_GW9Q2QhXi
+  name: ODIN
+  type: pool
+
+- address: Ef_OYrIEu5DMGU4sC9o64ZKfUdFFRoTeA9XwxIj7nGZBB0_k
+  name: Pavel Pool 1
+  type: pool
+
+- address: Ef9Pp5I6ct3NvQtMAiMsz1b5n25h5tpGGG89f7XqVrhdw2DE
+  name: Pavel Pool 2
+  type: pool
+
+- address: Ef9r9nMn8L_mUxvoNUnlf5vmfm3IbYN0IFLpHYIeLjT7tgbL
+  name: Sol Laranja 1
+  type: pool
+
+- address: Ef_77UxbnpRFdaQ6QYBA6GEjJNXN9Dt5KaBJgCUBnEYVBRSW
+  name: Sol Laranja 2
+  type: pool
+
+- address: Ef_VLBZMy6RXS5CA680o48oqD-SG4fxOHUmVPTkpduysUIiP
+  name: The Dogs 1
+  type: pool
+
+- address: Ef8KaPsBIY1_qLf8foAKg4dHVTVM4Kc5AWFwJ_HXSjsgtN7f
+  name: The Dogs 2
+  type: pool
+
+- address: Ef8Q01195TNr875qczfyyY7imy_cQs4wEfMQQPFfMdwqbcIF
+  name: TON Syndrome 1
+  type: pool
+
+- address: Ef_dE9rdVt3hNzzWU-sH4educQyTuW-xLgAN-0e3YiWWpF9x
+  name: TON Syndrome 2
+  type: pool
+
+- address: Ef_X4pRKtgXOXYMOXNgXNRdlhkNKJ9bTKMfqvj6HDIiQG98F
+  name: TonUtils Pool 1
+  type: pool
+
+- address: Ef84e7qj_bxNbgbCOYGXwD-LUOCeUcPFEC_cd-7NLofjc067
+  name: TonUtils Pool 2
+  type: pool
+
+- address: EQB0SoxuGDx5qjVt0P_bPICFeWdFLBmVopHhjgfs0q-wsTON
+  name: wsTON
+  type: jetton
+
+- address: EQBI-wGVp_x0VFEjd7m9cEUD3tJ_bnxMSp0Tb9qz757ATEAM
+  name: Whales Team Pool 2
+  type: pool
+
+- address: EQCY4M6TZYnOMnGBQlqi_nyeaIB1LeBFfGgP4uXQ1VWhales
+  name: Whales Nominators Pool 2
+  type: pool
+
+- address: EQCOj4wEjXUR59Kq0KeXUJouY5iAcujkmwJGsYX7qPnITEAM
+  name: Whales Team Pool 1
+  type: pool
+
+- address: EQDvvBmP3wUcjoXPY1jHfT4-fgb294imVYH5EHdLnAKeeper
+  name: Tonkeeper Whales Pool 2
+  type: pool
+
+- address: EQCkR1cGmnsE45N4K0otPl5EnxnRakmGqeJUNua5fkWhales
+  name: Whales Nominators Pool 1
+  type: pool
+
+- address: EQDFvnxuyA2ogNPOoEj1lu968U4PP8_FzJfrOWUsi_o1CLUB
+  name: Whales Club Pool 1
+  type: pool
+
+- address: EQA_cc5tIQ4haNbMVFUD1d0bNRt17S7wgWEqfP_xEaTACLUB
+  name: Whales Club Pool 2
+  type: pool
+
+- address: EQCpCjQigwF27KQ588VhQv9jm_DUuL_ZLY3HCf_9yZW5_ePN
+  name: Whales ePN Pool 2
+  type: pool
+
+- address: EQBYtJtQzU3M-AI23gFM91tW6kYlblVtjej59gS8P3uJ_ePN
+  name: Whales ePN Pool 1
+  type: pool
+
+- address: Ef8zS4jd_1n4AvA9SNxpEb77sXG7syWfgqTUIFfsCA-0xsm0
+  name: TonApp Pool 1
+  type: pool
+
+- address: Ef_IZXekW6BZDx5kaMdr9bYRJm-gdZJHiLu4XJTt_brHLnFu
+  name: TonApp Pool 2
+  type: pool
+
+- address: Ef8-Gs62B49bv-rYePwF7fx6nPFUeTDWKbVu1Krimpw1xujW
+  name: Ultra TON Blades 1
+  type: pool
+
+- address: Ef87wEN4OfYzTFbFDbU76-pqm1QOsJdogCrJEzABRfG0bYaU
+  name: Ultra TON Blades 2
+  type: pool
+
+- address: Ef-4MnMJuUUSyiaZWH6bGLQjSH4eKcaLAF9lt7GopkfRP1s-
+  name: Vice City Blues 1
+  type: pool
+
+- address: Ef-W-k5dQH642Zl7J5NVM6t1PM8qExGTbX-Y50MFml5tuNxW
+  name: Vice City Blues 2
+  type: pool
+
+- address: Ef8eVB4pGAKMGKGWuWHjqQ79ZM_6o_WfO9N0WP31xO9vyWFp
+  name: Web Capital 1
+  type: pool
+
+- address: Ef8DAo76lzTKle7-MNTV7iOLRPPdPgQYV6oUZcmwDn3ioHoU
+  name: Web Capital 2
+  type: pool
+
+- address: UQAUgVXUBJC7c72oEaQGowLvWhnf-nKghL7zBX8FSqrSXhe9
+  name: TonStake Deposit
+  type: wallet
+
+- address: Uf9qXoe6qX5kboeTbXXdxNOcqCA53Oi9LYsY66l4FuNLZUh0
+  name: TonStake Validator
+  type: wallet
+
+- address: UQAOCN7KlgGzTp6YjW6d_fm_ibJEUe0VwFyKNnZVzlL4JYty
+  name: TonStake Withdrawal
+  type: wallet
+
+- address: UQCz4NlftqOJlDZFerutRjy8bpDuNkLuLFn9pHsnK-mfXrux
+  name: TON Coin Pool Fund
+  type: wallet
+
+- address: UQCUp88072pLUGNQCXXXDFJM3C5v9GXTjV7ou33Mj3r0XqBT
+  name: TON Coin Pool Rewards
+  type: wallet
+
+- address: UQAW6gzsWc-zqY7Z9rquxxeOA4Y6QMB09skcBXDnnuL3EPLO
+  name: TON Coin Pool Withdraw 2
+  type: wallet
+
+- address: UQDfbIxBNnGdCSYyKu0SxPtdzVrUBWlc73LXHia4fLt2IfLn
+  name: TON Universe Pool
+  type: wallet
+
+- address: UQC2T_EwQ9Gvv7mKWdKP_fVqalEBBa5wWBn2I1BgeIcfSyme
+  name: TON Universe Pool Withdraw 1
+  type: wallet
+
+- address: UQCW1v0RwP31xMrDgUu0Qa18Z0YssSulsrhoDtZHpJ6p5pAM
+  name: TON Universe Pool Withdraw 2
+  type: wallet
+
+- address: UQA3hKVrpll-jVAtA1KjfpaMJ7YGg44M6DQuBdBX9G5xW05X
+  name: TON Pool
+  type: wallet
+
+- address: UQA4FvvNgz9GThubbM4F4CQBZR26uP6UH13CoEODBAOXJFbx
+  name: TON Pool Withdraw 1
+  type: wallet
+
+- address: UQBN5uMyngPBKG2mwXmfqj3rZWP2tLMaY9NsmUOiJUZ3r4Ia
+  name: TON Pool Withdraw 2
+  type: wallet
