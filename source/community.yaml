@@ -1371,3 +1371,16 @@
 - address: UQDHCN7ac3VhrjVfygFLI6J01HJ42ggyzVQvlNLd2-HeliqS
   name: Getgems Gift Minter
   type: wallet
+
+- address: EQD58qThgh0R_mL32L-Eawopuim-pASGnwDCSzUgFufqjTfr
+  name: "stargate.zone: Bridge"
+  description: |-
+    Bridge contract of StarGate, a service for swapping crypto and Telegram Stars.
+    Addresses are published at https://stargate.zone/docs/contracts
+    Not affiliated with stargate.finance.
+
+- address: EQDVvx1Gs3SP2I9uOoL3VMAW2WCOX_xAGx7JHl_tizQrphvL
+  name: "stargate.zone: DEX Router"
+  description: |-
+    DEX router contract of StarGate.
+    Addresses are published at https://stargate.zone/docs/contracts
